@@ -1,1 +1,301 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><title>Rafay Mahmood | Publications</title><meta http-equiv="refresh" content="0; url=index.html#publications"><a href="index.html#publications">Publications</a></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Publications & Patents | Muhammad Rafay Mahmood</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <script>
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else { document.documentElement.classList.remove('dark'); }
+        tailwind.config = { darkMode: 'class', theme: { extend: { colors: { indigo: { 350: '#A5B4FC', 400: '#818CF8', 600: '#4F46E5' } } } } }
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; transition: background-color 0.3s ease, color 0.3s ease; } 
+        .bg-custom-light { background-color: #fdfcf8; }
+        .dark .bg-custom-light { background-color: #0f172a; }        
+        .bento-card { background: white; border-radius: 12px; border: 1px solid #e5e7eb; padding: 2rem; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; }
+        .dark .bento-card { background: #1e293b; border-color: #334155; }
+        .bento-card:hover { transform: translateY(-3px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); border-color: #818CF8; }
+        
+        .pub-card { cursor: default; }
+        .pub-card:hover { border-color: #e5e7eb; }
+        .dark .pub-card:hover { border-color: #334155; }
+        
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-in-down { animation: fadeInDown 0.4s ease-out forwards; }
+    </style>
+</head>
+
+<body class="bg-custom-light text-slate-800 dark:text-slate-200 min-h-screen flex flex-col relative">
+
+    <!-- 메인 네비게이션 바 -->
+    <nav class="max-w-7xl mx-auto px-6 py-6 w-full flex justify-between items-center sticky top-0 bg-custom-light/90 dark:bg-[#0f172a]/90 backdrop-blur-md z-50 border-b border-slate-200/50 dark:border-slate-800/50">
+        <a href="/" class="text-xl font-bold text-slate-900 dark:text-white tracking-tighter hover:text-indigo-600 transition-colors">
+            Muhammad Rafay Mahmood
+        </a>
+    
+        <div class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">
+            <a href="/" class="hover:text-indigo-600 transition-colors">Home</a>
+            <a href="news/archive.html" class="hover:text-indigo-600 transition-colors">News</a>
+            <a href="experience.html" class="hover:text-indigo-600 transition-colors">Experience</a>
+            <a href="publications.html" class="text-indigo-600 dark:text-indigo-400">Publications</a>
+            <a href="presentations.html" class="hover:text-indigo-600 transition-colors">Presentations</a>
+            <a href="projects.html" class="hover:text-indigo-600 transition-colors">Projects</a>
+            <a href="funded-research.html" class="hover:text-indigo-600 transition-colors">Funding</a>
+            <a href="skills.html" class="hover:text-indigo-600 transition-colors">Skills</a>
+            <a href="awards.html" class="hover:text-indigo-600 transition-colors">Awards</a>
+            <a href="/contact/" class="hover:text-indigo-600 transition-colors">Contact</a>
+            
+            <button id="theme-btn-desktop" class="ml-2 p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors focus:outline-none">
+                <i class="fas fa-sun text-lg text-amber-500 dark:hidden"></i>
+                <i class="fas fa-moon text-lg text-slate-400 hidden dark:block"></i>
+            </button>
+        </div>
+    
+        <div class="flex md:hidden items-center gap-3">
+            <button id="theme-btn-mobile" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors focus:outline-none">
+                <i class="fas fa-sun text-lg text-amber-500 dark:hidden"></i>
+                <i class="fas fa-moon text-lg text-slate-400 hidden dark:block"></i>
+            </button>
+            <button onclick="toggleMobileMenu()" class="p-2 text-slate-600 dark:text-slate-400 focus:outline-none">
+                <i id="menu-icon" class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 p-10 flex flex-col gap-8 text-lg font-semibold shadow-2xl animate-fade-in-down">
+            <a href="/" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Home</a>
+            <a href="news/archive.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">News</a>
+            <a href="experience.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Experience</a>
+            <a href="publications.html" onclick="toggleMobileMenu()" class="text-indigo-600 dark:text-indigo-400">Publications</a>
+            <a href="presentations.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Presentations</a>
+            <a href="projects.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Projects</a>
+            <a href="funded-research.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Funding</a>
+            <a href="skills.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Skills</a>
+            <a href="awards.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Awards</a>
+            <a href="/contact/" onclick="toggleMobileMenu()" class="pt-6 border-t border-slate-100 dark:border-slate-800 hover:text-indigo-600">Contact Info</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-6 py-20 w-full flex-grow space-y-24">
+        
+        <header class="mb-12 border-b border-slate-200 dark:border-slate-800 pb-10 text-center md:text-left">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">Publications & Patents</h1>
+            <p class="text-slate-500 dark:text-slate-400 italic text-lg leading-relaxed">
+                "Academic contributions and research outputs."
+            </p>
+        </header>
+
+        <section>
+            <h2 class="text-2xl font-bold mb-8 dark:text-white flex items-center gap-3">
+                <i class="far fa-file-alt text-indigo-500"></i> Publications
+            </h2>
+            
+            <div class="space-y-6">
+                <div class="bento-card pub-card border-l-4 border-l-indigo-500">
+                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-6">
+                        <div class="space-y-3">
+                            <p class="text-[11px] font-bold uppercase tracking-[0.25em] text-indigo-500">Co-author · Submitted</p>
+                            <p class="text-lg text-slate-900 dark:text-white leading-snug font-bold">
+                                Scientific Reports
+                            </p>
+                            <p class="text-base text-slate-600 dark:text-slate-300 italic">
+                                Numerical and experimental investigation of cavitation-mediated mechanical fractionation in a viscoelastic tissue-mimicking phantom using 20 kHz ultrasound at sub-MPa pressures
+                            </p>
+                        </div>
+                        <span class="bg-slate-100 dark:bg-slate-800 px-4 py-1.5 rounded-lg text-xs font-bold text-slate-500 tracking-widest self-start md:self-auto">Dec 11 2026</span>
+                    </div>
+                </div>
+
+                <div class="bento-card pub-card border-l-4 border-l-indigo-500">
+                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-6">
+                        <div class="space-y-3">
+                            <p class="text-[11px] font-bold uppercase tracking-[0.25em] text-indigo-500">Co-author · Under review</p>
+                            <p class="text-lg text-slate-900 dark:text-white leading-snug font-bold">
+                                Ultrasonics Sonochemistry
+                            </p>
+                            <p class="text-base text-slate-600 dark:text-slate-300 italic">
+                                Acoustic cavitation energy level analysis during pressure-modulated shockwave histotripsy
+                            </p>
+                        </div>
+                        <span class="bg-slate-100 dark:bg-slate-800 px-4 py-1.5 rounded-lg text-xs font-bold text-slate-500 tracking-widest self-start md:self-auto">Oct 06 2026</span>
+                    </div>
+                </div>
+
+                <div class="bento-card pub-card border-l-4 border-l-indigo-500">
+                    <div class="flex flex-col md:flex-row md:items-start md:justify-between gap-6">
+                        <div class="space-y-3">
+                            <p class="text-[11px] font-bold uppercase tracking-[0.25em] text-indigo-500">Co-first author · Under review · Round 3 completed</p>
+                            <p class="text-lg text-slate-900 dark:text-white leading-snug font-bold">
+                                Scientific Reports
+                            </p>
+                            <p class="text-base text-slate-600 dark:text-slate-300 italic">
+                                Deep learning-based prediction of boiling histotripsy focal position from pre-treatment B-mode ultrasound images: A proof-of-concept study
+                            </p>
+                        </div>
+                        <span class="bg-slate-100 dark:bg-slate-800 px-4 py-1.5 rounded-lg text-xs font-bold text-slate-500 tracking-widest self-start md:self-auto">Aug 22 2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="text-2xl font-bold mb-8 dark:text-white flex items-center gap-3">
+                <i class="fas fa-file-signature text-indigo-500"></i> Patents
+            </h2>
+            
+            <div class="space-y-6">
+                
+                <div class="bento-card border-l-4 border-l-indigo-500 group flex flex-col sm:flex-row justify-between items-start gap-4" onclick="openPatentModal('us-patent')">
+                    <div>
+                        <div class="mb-4">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-indigo-100 text-indigo-700 dark:bg-indigo-900/40 dark:text-indigo-300 rounded-md text-[10px] font-black uppercase tracking-widest">
+                                <i class="fas fa-globe-americas"></i> International (US)
+                            </span>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 dark:text-white mb-2 leading-tight group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition-colors">Real-time prediction system and method for histotripsy treatment location</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Pahk KJ, Mahmood MR, Won SM, Kim SH</p>
+                    </div>
+                    <div class="flex flex-col items-end gap-2 shrink-0 mt-2 sm:mt-0">
+                        <span class="bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Pending</span>
+                        <span class="text-xs font-bold text-slate-400 tracking-widest">AUG 2025</span>
+                    </div>
+                </div>
+
+                <div class="bento-card border-l-4 border-l-emerald-500 group flex flex-col sm:flex-row justify-between items-start gap-4" onclick="openPatentModal('kr-patent')">
+                    <div>
+                        <div class="mb-4">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300 rounded-md text-[10px] font-black uppercase tracking-widest">
+                                <i class="fas fa-map-marker-alt"></i> Domestic (KR)
+                            </span>
+                        </div>
+                        <h3 class="font-bold text-lg text-slate-900 dark:text-white mb-2 leading-tight group-hover:text-emerald-600 dark:group-hover:text-emerald-400 transition-colors">Real-time prediction system and method for histotripsy treatment location</h3>
+                        <p class="text-sm text-slate-500 dark:text-slate-400">Pahk KJ, Mahmood MR, Won SM, Kim SH</p>
+                    </div>
+                    <div class="flex flex-col items-end gap-2 shrink-0 mt-2 sm:mt-0">
+                        <span class="bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider">Pending</span>
+                        <span class="text-xs font-bold text-slate-400 tracking-widest">MAR 2025</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <footer class="mt-24 pt-10 border-t border-slate-200 dark:border-slate-800 text-center">
+            <a href="/" class="text-indigo-600 font-bold hover:underline transition-all hover:gap-4 flex items-center justify-center gap-2">
+                <i class="fas fa-home"></i> Back to Home
+            </a>
+        </footer>
+    </main>
+
+    <a href="#" class="fixed bottom-8 right-8 z-50 flex flex-col items-center gap-1 text-slate-400 hover:text-indigo-600 transition-all duration-300 group">
+        <span class="text-2xl group-hover:-translate-y-1 transition-transform">↑</span>
+        <span class="text-[10px] font-bold tracking-widest uppercase">TOP</span>
+    </a>
+
+    <div id="patent-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+        <div class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm" onclick="closePatentModal()"></div>
+        <div class="relative bg-white dark:bg-slate-900 max-w-2xl w-full rounded-3xl p-8 sm:p-10 shadow-2xl overflow-y-auto max-h-[90vh] transform scale-95 transition-transform duration-300 border border-slate-200 dark:border-slate-800" id="modal-inner">
+            <button onclick="closePatentModal()" class="absolute top-6 right-6 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white transition-colors focus:outline-none">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modal-content">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            menu.classList.toggle('hidden');
+            if (menu.classList.contains('hidden')) {
+                icon.classList.replace('fa-times', 'fa-bars');
+            } else {
+                icon.classList.replace('fa-bars', 'fa-times');
+            }
+        }
+
+        const handleThemeSwitch = () => {
+            document.documentElement.classList.toggle('dark');
+            const isDark = document.documentElement.classList.contains('dark');
+            localStorage.setItem('color-theme', isDark ? 'dark' : 'light');
+        };
+        
+        document.getElementById('theme-btn-desktop').onclick = handleThemeSwitch;
+        document.getElementById('theme-btn-mobile').onclick = handleThemeSwitch;
+
+        const patentData = {
+            'us-patent': {
+                type: "International Patent Application (US)",
+                typeColor: "text-indigo-600 dark:text-indigo-400",
+                title: "Real-time prediction system and method for histotripsy treatment location",
+                inventors: "Ki Joo Pahk, Muhammad Rafay Mahmood, Seok-min Won, Seong-hyun Kim",
+                date: "Aug 20, 2025",
+                status: "Pending",
+                statusColor: "text-indigo-500 dark:text-indigo-400",
+                desc: "This technology utilizes an AI model to predict and display the histotripsy focal point in real-time within an ultrasound imaging environment prior to treatment. It accounts for changes in the relative position and distance between the focused ultrasound transducer and the patient's skin surface, addressing the limitations of existing pre-treatment prediction methods."
+            },
+            'kr-patent': {
+                type: "Domestic Patent Application (KR)",
+                typeColor: "text-emerald-600 dark:text-emerald-400",
+                title: "Real-time prediction system and method for histotripsy treatment location",
+                titleKr: "히스토트립시 치료 위치 실시간 예측 방법",
+                inventors: "Ki Joo Pahk, Muhammad Rafay Mahmood, Seok-min Won, Seong-hyun Kim",
+                date: "Mar 12, 2025",
+                status: "Pending",
+                statusColor: "text-indigo-500 dark:text-indigo-400",
+                desc: "This technology utilizes an AI model to predict and display the histotripsy focal point in real-time within an ultrasound imaging environment prior to treatment. It accounts for changes in the relative position and distance between the focused ultrasound transducer and the patient's skin surface, addressing the limitations of existing pre-treatment prediction methods."
+            }
+        };
+
+        const modal = document.getElementById('patent-modal');
+        const modalInner = document.getElementById('modal-inner');
+
+        function openPatentModal(id) {
+            const data = patentData[id];
+            const krTitleHtml = data.titleKr ? `<h3 class="text-base sm:text-lg font-medium text-slate-500 dark:text-slate-400 mt-2 mb-6 pr-8 break-keep">${data.titleKr}</h3>` : `<div class="mb-6"></div>`;
+
+            document.getElementById('modal-content').innerHTML = `
+                <p class="${data.typeColor} font-bold text-[10px] uppercase tracking-widest mb-2">${data.type}</p>
+                <h2 class="text-2xl sm:text-3xl font-bold dark:text-white leading-tight pr-8">${data.title}</h2>
+                ${krTitleHtml}
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-y-6 gap-x-4 text-sm border-y border-slate-100 dark:border-slate-800 py-6 mb-8 bg-slate-50/50 dark:bg-slate-900/50 rounded-xl px-4">
+                    <div><p class="text-slate-400 font-bold uppercase text-[10px] tracking-widest mb-1">Status</p><p class="${data.statusColor} font-bold">${data.status}</p></div>
+                    <div><p class="text-slate-400 font-bold uppercase text-[10px] tracking-widest mb-1">Date</p><p class="font-medium dark:text-slate-200">${data.date}</p></div>
+                    <div class="sm:col-span-2"><p class="text-slate-400 font-bold uppercase text-[10px] tracking-widest mb-1">Inventors</p><p class="font-medium dark:text-slate-200">${data.inventors}</p></div>
+                </div>
+                
+                <div class="space-y-4">
+                    <p class="text-slate-800 dark:text-slate-200 font-bold text-lg">Technology Overview</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-justify text-sm">${data.desc}</p>
+                </div>
+            `;
+            
+            modal.classList.remove('hidden');
+            void modal.offsetWidth;
+            modal.classList.remove('opacity-0');
+            modalInner.classList.remove('scale-95');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closePatentModal() {
+            modal.classList.add('opacity-0');
+            modalInner.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }, 300);
+        }
+    </script>
+</body>
+</html>
