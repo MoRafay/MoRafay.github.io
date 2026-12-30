@@ -1,98 +1,345 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rafay Mahmood | Biomedical Engineering</title>
-<meta name="description" content="Muhammad Rafay Mahmood, M.Eng. Therapeutic ultrasound systems, medical imaging AI and acoustic signal processing. Research portfolio in English and Korean.">
-<style>
-*{box-sizing:border-box}body{--paper:#fafbf9;--ink:#102736;--muted:#495f6d;--line:#d7e1df;--accent:#006f6a;--pale:#e5f3ee;background:var(--paper);color:var(--ink);font:16px/1.66 Arial,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;margin:0;word-break:keep-all;overflow-wrap:anywhere}
-body.dark{--paper:#0a1924;--ink:#eff9fa;--muted:#b0c4cf;--line:#2a414e;--accent:#76e3d1;--pale:#163741;color-scheme:dark}
-a,button{font:inherit;color:inherit;cursor:pointer;text-decoration:none}button{background:none;border:0;padding:0}a:hover,button:hover,.on{color:var(--accent)}:focus-visible{outline:3px solid #1caaa0;outline-offset:4px}
-header,footer,.rule{border-bottom:1px solid var(--line)}.wrap,main{margin:auto;width:min(1160px,90%)}.flex,nav,.controls,.btns{display:flex;align-items:center;gap:22px}.flex{justify-content:space-between}header .wrap{min-height:80px}header,footer,nav{font-size:14px}.brand{display:flex;align-items:center;gap:10px;font-size:19px;letter-spacing:-.6px;font-weight:bold}.brand svg{width:38px;color:var(--accent)}nav{gap:27px}nav a{padding:6px 0;border-bottom:2px solid transparent}nav .on{border-color:var(--accent)}.controls{gap:16px}.controls button{font-size:14px;font-weight:bold}.controls svg{display:block}.button{background:var(--ink);color:var(--paper);padding:12px 21px;border-radius:7px;display:inline-flex;align-items:center;justify-content:center;gap:22px;font-weight:600;font-size:14px}.button:hover{background:var(--accent);color:var(--paper)}header .button{padding:8px 15px}
-.hero{display:grid;grid-template-columns:1.04fr 1fr;gap:5%;align-items:center;padding:60px 0 50px}.portrait{width:52px;height:52px;border-radius:50%;object-fit:cover;object-position:50% 30%;background:var(--pale)}.kicker,small,.flag,.num{font:600 12px/1.5 'Courier New',monospace;letter-spacing:1.2px;text-transform:uppercase;color:var(--accent)}.kicker{display:flex;align-items:center;gap:15px}
-h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(44px,5.8vw,78px)/1.03 Georgia,serif;letter-spacing:-.047em;margin:22px 0}h2{font-size:clamp(33px,3.4vw,49px)}h3{font-size:22px;line-height:1.3;letter-spacing:-.6px}p{color:var(--muted);max-width:74ch}.hero p,.lead{font-size:18px;line-height:1.6;max-width:50ch}.btns{margin-top:28px;flex-wrap:wrap;font-size:15px;font-weight:600}.textlink{color:var(--accent);border-bottom:1px solid;display:inline-block}.art{position:relative;background:#081e31;border-radius:16px;overflow:hidden;color:#f8ffff}.art svg{width:100%;display:block}.art .top,.art .bottom{position:absolute;left:6%;right:6%;display:flex;justify-content:space-between;align-items:center;gap:5px}.art .top{top:6%;color:#9ceddb;font:12px monospace;letter-spacing:1px}.bottom{bottom:6%;font-size:15px}.bottom button{color:white;width:37px;height:37px;border:1px solid #68808e;border-radius:50%;font-size:19px;line-height:1}.bottom button:hover{background:#315365}.bottom div{display:flex;gap:8px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line);padding:24px 0}.stats>*{display:flex;align-items:center;gap:14px;padding-left:12%;border-left:1px solid var(--line);font-size:14px;color:var(--muted)}.stats>*:first-child{padding:0;border:0}.stats b{font:38px Georgia;color:var(--ink);letter-spacing:-2px}
-section{padding:42px 0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:38px 24px;margin:24px 0}.card svg{display:block;width:100%;border-radius:12px;margin-bottom:18px}.card:hover svg{filter:brightness(1.16)}.card h3{margin:8px 0}.card p{font-size:15px}.card:hover h3{text-decoration:underline;text-underline-offset:4px}.row{display:grid;grid-template-columns:22% 1fr;gap:22px;border-top:1px solid var(--line);padding:25px 0}.row p{margin:8px 0;max-width:76ch}.row small{letter-spacing:.5px}.row h3{font-size:20px}.flag{background:var(--pale);padding:5px 10px;border-radius:5px;letter-spacing:0;display:inline-block;text-transform:none}.filters{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}.filters button{border:1px solid var(--line);padding:7px 16px;font-size:14px;border-radius:22px}.filters button.on{background:var(--ink);color:var(--paper)}.title{padding:52px 0 32px}.title h1{max-width:22ch;font-size:clamp(42px,5vw,70px)}.detail{display:grid;grid-template-columns:1fr 1.2fr;gap:6%;padding-bottom:48px}.detail h3{margin:24px 0 8px}.detail aside p{font-size:14px;margin-top:10px}.detail aside svg{width:100%;border-radius:12px}.detail aside{min-width:0}.detail article h3:first-child{margin-top:0}footer{margin-top:50px;border-top:1px solid var(--line);padding:38px 0}footer .flex,footer nav{flex-wrap:wrap}footer p{font-size:13px;margin-top:22px}.mini{font-size:14px}.group{margin:45px 0 25px;font-size:32px}main{min-height:62vh}.copy{margin-left:16px}html:lang(ko) h1,html:lang(ko) h2{font-family:inherit;font-weight:650;line-height:1.24}html:lang(ko) .hero h1{font-size:clamp(43px,5vw,67px)}
-@media(max-width:1020px){header .wrap{flex-wrap:wrap;gap:6px;padding:14px 0}header nav{order:3;width:100%;overflow:auto;gap:22px;white-space:nowrap}.stats>*{display:block}.stats b{display:block}.hero{gap:3%}.bottom{font-size:13px}.art .top{font-size:10px}.grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:740px){.hero,.grid,.detail,.row{grid-template-columns:1fr;gap:26px}.hero{padding:32px 0}.row{gap:9px}.stats{grid-template-columns:1fr 1fr;row-gap:18px}.stats>*:nth-child(3){border:0;padding:0}.stats b{font-size:31px}.hero p,.lead{font-size:16px}.hero h1{font-size:clamp(45px,11vw,62px)}.brand{font-size:16px;gap:4px}.brand svg{width:29px}header .button{padding:6px 9px;font-size:12px}.controls{gap:11px}section{padding:24px 0}.btns{gap:15px}.flex{gap:12px}.mini{font-size:13px}.bottom button{width:32px;height:32px}.title{padding-top:32px}.kicker{font-size:11px}.art .top{letter-spacing:0}.grid{gap:37px}.detail{padding-bottom:18px}footer nav{gap:12px}.detail aside svg{max-height:340px}.controls button{font-size:13px}}
-@media print{header,footer,.filters,.btns,.bottom button,.copy{display:none}.row,.card{break-inside:avoid}body{print-color-adjust:exact}}
-</style></head><body><header></header><main id="main" tabindex="-1"></main><footer></footer>
-<script>
-const projects=[["focus", "AI", "2022.05 – 2025.12   KMDF   /   2025.03 – 2026.08   NRF", "OpenCV, k-Wave, TensorFlow, Keras, MLP", "Predicting the focus of boiling histotripsy~보일링 히스토트립시 초점 위치 예측", "How far does a therapy focus shift when the tissue surface curves or tilts? I used a B-mode image taken before treatment to predict the lateral and axial coordinates of peak pressure.~조직 표면이 기울거나 휘면 치료 초점은 얼마나 이동할까? 치료 전 B-mode 영상으로 최대 음압이 형성되는 지점의 측방향과 축방향 좌표를 예측했다.", "I measured the transducer field with a hydrophone and matched the location and size of the focus in k-Wave. I varied surface geometry, angle, distance and depth, then used the pressure maximum in each simulation as the training label.~하이드로폰으로 음장을 측정한 뒤 초점의 위치와 크기를 기준으로 k-Wave 입력 조건을 조정했다. 조직 표면의 형상, 기울기, 거리와 깊이를 바꾸며 시뮬레이션마다 최대 음압 좌표를 학습용 정답으로 추출했다.", "I suppressed speckle, traced the water–tissue boundary with Canny edge detection and normalized the contour images. I trained and cross-validated an MLP regressor, then compared its predictions with simulations and physical measurements at 8 and 20 mm in shaped phantoms and excised bovine liver.~스페클 잡음을 줄이고 Canny Edge Detection으로 물과 조직의 경계를 추출했다. 경계 영상을 정규화해 MLP 회귀 모델을 학습하고 교차검증했다. 평면과 경사면, 대칭 및 비대칭 곡면 팬텀과 적출 소 간 조직을 이용해 8 mm와 20 mm 깊이에서 예측값, 시뮬레이션 결과, 실측값을 비교했다.", "The phantom tests showed why reporting a single simulation score would obscure the largest errors. Axial errors varied across surface conditions. This work led to oral presentations in Taipei and Seoul, a KOSOMBE award and patent applications in Korea and the US.~각 표면 조건에서 축방향 오차의 차이가 커서 시뮬레이션 점수와 실제 팬텀 실험 오차를 구분해 평가했다. 타이베이와 서울에서 구두 발표했고 대한의용생체공학회 우수논문상을 받았다. 국내와 미국에 특허를 출원했다."], ["system", "Systems", "2025.03 – 2026.08   NRF   /   SNUH", "2 MHz HIFU, BH, PSH, Hydrophone, Autodesk Fusion", "From single pulses to volume treatment~단일 지점에서 체적 조사까지", "A focus measured in water describes one point. How can a treatment system cover a volume without repeatedly exposing the same region?~수조에서 측정한 초점은 한 지점이다. 조사 범위를 체적으로 넓힐 때 같은 부위에 에너지가 반복적으로 집중되는 현상을 어떻게 줄일 수 있을까?", "I assembled the generator, RF amplifier, matching network and transducer. I designed and printed mounts, measured pressure and focal dimensions with needle and fiber-optic hydrophones, and used high-speed footage to time the onset of boiling.~신호발생기와 RF 증폭기, 매칭 네트워크, 트랜스듀서를 연결했다. 고정 장치를 설계해 3D 프린터로 제작하고 니들 및 광섬유 하이드로폰으로 음압과 초점 크기를 측정했다. 고속촬영 영상에서 비등 기포가 나타나는 시점을 확인했다.", "I expanded sonication from points to lines, planes and volumes. To limit overlap and heat accumulation, I changed the order of exposures and coordinated stage speed with pulse timing. I compared boiling and pressure-modulated shockwave histotripsy in gels and excised tissues.~점에서 선, 면, 체적으로 조사 범위를 넓혔다. 중첩과 열 누적을 줄이기 위해 조사 순서를 바꾸고 펄스 반복 주기에 맞춰 스테이지 이송 속도를 조절했다. 겔과 적출 조직에서 BH와 가변압력 충격파 히스토트립시의 파쇄 양상을 비교했다.", "With Seoul National University Hospital, I set up the porcine study, delivered exposures and compared section photographs with planned coverage and histology. I also checked boundary extraction on porcine B-mode images. This check covered the contour detector only.~서울대학교병원 공동 돼지 전임상 실험에서 장비 구성과 조사를 담당했다. 조직 단면 사진을 계획한 범위 및 조직학적 평가와 대조했다. 직접 획득한 B-mode 영상에서는 조직 경계 검출 단계까지 적용해 확인했다."], ["pci", "Signals", "2024.07 – 2026.08   IITP", "Prodigy, MATLAB, FFT, Beamforming, PCI, PAM", "Mapping cavitation through the skull~경두개 캐비테이션 영상 재구성", "Where did a bubble emit sound? The same event reaches individual array elements at different times, and the skull changes the propagation path.~기포에서 발생한 음향 신호는 어디에서 왔을까? 같은 신호도 수신 소자마다 도착 시점이 다르고 두개골을 통과하면 전파 경로까지 달라진다.", "I acquired multichannel RF data with the S-Sharp Prodigy and processed each channel in MATLAB. Frequency filtering isolated fundamental, harmonic and subharmonic components for comparison.~S-Sharp Prodigy에서 다채널 RF 데이터를 획득하고 MATLAB으로 채널별 신호를 처리했다. FFT와 주파수 필터링으로 기본파, 고조파, 분수조화파를 분리해 비교했다.", "I aligned channels using arrival-time differences and reconstructed two-dimensional emission maps with passive cavitation imaging and passive acoustic mapping. I ran paired k-Wave models with and without the skull to examine delays and scattering.~수신 시간차를 반영해 빔포밍하고 수동형 캐비테이션 영상화와 수동 음향 매핑으로 2차원 발생 위치를 재구성했다. 두개골 유무만 달리한 k-Wave 모델을 비교해 지연과 산란의 영향을 살폈다.", "I examined how the position and spread of the reconstructed source changed and reused the reconstruction workflow on recordings from microbubble experiments.~재구성한 신호의 중심 위치와 퍼짐이 어떻게 달라지는지 분석했다. 이후 혈액뇌장벽 개방 연구에서 수집한 미세기포 신호에도 같은 영상 재구성 과정을 적용했다."], ["unet", "AI", "2026.03 – 2026.08   NRF", "U-Net, TensorFlow, Multi-task learning", "One image, two outputs~조직 분할과 초점 회귀를 결합한 U-Net", "The first model needed a separate contour extraction step. Could one image encoder support both tissue segmentation and focal coordinates?~기존 모델은 조직 경계를 별도로 추출해야 했다. 하나의 영상 인코더가 조직 분할과 초점 좌표 예측에 필요한 특징을 함께 학습할 수 있을지 검토했다.", "I traced the input and output shapes of the contour detector and regressor, prepared B-mode training images and implemented a U-Net for tissue segmentation.~기존 경계 검출기와 좌표 회귀 모델의 입출력 형태를 비교하고 B-mode 학습 영상을 전처리해 조직 영역을 분할하는 U-Net을 구현했다.", "Segmentation needs a spatial mask, while regression returns a coordinate pair. I designed separate output branches that share image features and implemented the initial joint architecture.~분할 결과는 픽셀 단위 마스크이고 회귀 결과는 좌표 한 쌍이다. 영상 특징은 공유하되 결과는 별도 분기에서 출력하도록 설계하고 초기 통합 구조를 구현했다.", "I implemented frame-by-frame inference and overlaid the detected boundary on video for inspection. The integrated model remained a prototype. The reported focus accuracy belongs to the earlier MLP.~동영상에서 프레임마다 추론하고 검출 경계를 원본 위에 겹쳐 확인하는 기능을 구현했다. 통합 모델은 초기 구현 단계이며 초점 예측 성능 수치는 앞선 MLP 연구에 해당한다."], ["bbb", "Signals", "2023.12 – 2026.08   KEIT", "LIFU, Optical imaging, FFT, PCI, PAM", "Matching microbubble motion to sound~광학 영상과 음향 신호로 본 미세기포", "In a study of focused ultrasound for blood–brain barrier opening, what could we learn by observing the same exposure in two ways?~혈액뇌장벽 개방 연구에서 동일한 조사 조건을 광학 영상과 초음파 신호로 관찰하면 어떤 차이를 확인할 수 있을까?", "I selected drive and measurement equipment and built a setup for low-intensity focused ultrasound exposure and optical observation under flow.~구동 장비와 계측 장비를 선정해 유동 환경에서 저강도 집속초음파를 조사하고 미세기포를 광학적으로 관찰하는 실험계를 구축했다.", "I reviewed images before and after exposure, analyzed the RF spectrum and mapped emission locations using the reconstruction methods from the transcranial study.~조사 전후 영상에서 기포 거동을 확인했다. 수신 신호의 주파수 성분을 분석하고 경두개 연구에서 구현한 영상 재구성 기법으로 음향 신호 발생 위치를 계산했다.", "Comparing optical motion with the acoustic maps gave us two observations of bubble response for each exposure condition. I co-authored presentations at ISTU 2024 and KOSOMBE 2026.~조건별로 기포의 움직임과 수신 신호의 특성을 대조해 캐비테이션 양상을 분석했다. ISTU 2024와 대한의용생체공학회 2026 발표에 공저자로 참여했다."], ["low", "Systems", "2022.09 – 2026.08   BUE Lab", "20 kHz, FEM, Gilmore–Zener, High-speed imaging", "Bubble dynamics in viscoelastic phantoms~점탄성 팬텀에서의 기포 동역학", "Can low-frequency ultrasound produce mechanical fractionation below 1 MPa in a tissue-mimicking phantom?~조직의 점탄성을 모사한 팬텀에 1 MPa 미만의 저주파 초음파를 조사하면 기계적 파쇄가 나타날까?", "I worked on 20 kHz phantom experiments and recorded bubble formation, growth and collapse with a high-speed camera.~20 kHz 초음파를 이용한 팬텀 실험에 참여하고 고속카메라로 기포의 발생, 성장, 붕괴를 촬영했다.", "I analyzed changes over time and compared high-speed observations with a two-dimensional finite element field model and Gilmore–Zener bubble dynamics calculations.~영상에서 시간에 따른 기포 변화를 정량화하고 2차원 유한요소 음장 해석과 Gilmore–Zener 기포 동역학 모델의 계산 결과를 비교했다.", "We observed cavitation and mechanical fractionation under the tested phantom conditions. I helped visualize the results and co-authored the manuscript submitted to Scientific Reports in December 2026.~팬텀 실험 조건에서 캐비테이션과 기계적 파쇄를 관찰했다. 결과 시각화와 원고 작성에 참여해 2026년 12월 Scientific Reports에 공저자로 투고했다."], ["net", "Systems", "2025.03 – 2026.02   BUE Lab", "1 MHz dFUS, Acoustic radiation force, Flow model", "Recapturing fragments with an acoustic net~음향방사력을 이용한 잔여 파편 재포획", "After clot fragmentation, can an acoustic field capture material carried downstream in a flow model?~혈류 모사 환경에서 혈전을 파쇄한 뒤 흐름을 따라 이동하는 파편을 다시 포획할 수 있을까?", "I adjusted the output of a dual-focused transducer and compared capture across bead sizes, flow velocities and acoustic outputs.~1 MHz 이중 집속초음파 트랜스듀서의 출력을 조절하고 혈전 모사 비드의 크기, 유속, 출력에 따른 포획 특성을 비교했다.", "I tracked trajectories optically before and after fragmentation and evaluated the vessel wall for damage under each condition.~파쇄 전후 광학 영상에서 이동 경로와 포획 상태를 추적했다. 실험 조건별로 혈관벽 손상 여부도 평가했다.", "The flow experiments showed recapture of residual fragments. The observation applies to the experimental model and does not establish clinical efficacy.~혈류 모사 실험에서 잔여 파편이 다시 포획되는 현상을 확인했다. 이 결과의 검증 범위는 실험 모델에 한정된다."]];
-const records={"metrics": [["Simulation 01~독립 시뮬레이션 01", "Phantom model~조직 모사 팬텀 모델", "R² 0.93   /   RMSE 0.16 mm"], ["Simulation 02~독립 시뮬레이션 02", "Bovine liver model~소 간 조직 모델", "R² 0.92   /   RMSE 0.17 mm"], ["Experiment~실측 실험", "Physical phantoms at 8 and 20 mm~8 mm 및 20 mm 깊이의 팬텀 실험", "Axial MAE was approximately 0.26–1.73 mm across conditions. Lateral MAE was generally at or below 1 mm.~조건별 축방향 평균절대오차는 약 0.26–1.73 mm였으며 측방향 평균절대오차는 대체로 1 mm 이하였다."]], "publications": [["2026.12.11", "Numerical and experimental investigation of cavitation-mediated mechanical fractionation in a viscoelastic tissue-mimicking phantom using 20 kHz ultrasound at sub-MPa pressures", "Scientific Reports · Co-author~Scientific Reports · 공저자", "Submitted~투고 완료", "low"], ["2026.10.06", "Acoustic cavitation energy level analysis during pressure-modulated shockwave histotripsy", "Ultrasonics Sonochemistry · Co-author~Ultrasonics Sonochemistry · 공저자", "Under review~심사 중", "system"], ["2026.08.22", "Deep learning-based prediction of boiling histotripsy focal position from pre-treatment B-mode ultrasound images: A proof-of-concept study", "Scientific Reports · Co-first author. I rechecked preprocessing and validation, ran additional analyses and helped draft the response to reviewers.~Scientific Reports · 공동 제1저자. 전처리 코드와 검증 방법을 재검토하고 추가 분석과 영문 답변서 작성에 참여했다.", "Under review · Round 3 completed~심사 중 · 3차 라운드 완료", "focus"]], "patents": [["KR 2025.03.12<br>US 2025.08.20", "System and Method for Real-Time Prediction of Histotripsy Treatment Location~히스토트립시 치료 위치 실시간 예측시스템 및 예측방법", "The predicted focal coordinates are displayed on a pre-treatment ultrasound image to guide positioning.~치료 전 초음파 영상에 예측한 초점 좌표를 표시해 위치 설정을 돕는 기술이다.", "Applications filed~국내 및 미국 출원"]], "experience": [["2024.09 – 2026.08", "M.Eng. in Biomedical Engineering~경희대학교 생체의공학과 공학석사", "Kyung Hee University · GPA 4.20 / 4.30 · Advisor: Prof. Ki Joo Pahk<br>A surface-guided prediction AI model for boiling histotripsy focus in B-mode ultrasound images~평점 4.20 / 4.30 · 지도교수 박기주 교수<br>A surface-guided prediction AI model for boiling histotripsy focus in B-mode ultrasound images"], ["2022.05 – 2026.08", "Biomedical Ultrasound Engineering Laboratory~경희대학교 바이오메디컬초음파공학 연구실", "I joined the first cohort as an undergraduate, continued as a graduate researcher in September 2024 and worked on five funded studies. I compared vendor specifications and quotes, discussed terms with overseas suppliers and helped equip the lab.~연구실 1기 학부연구생으로 합류해 2024년 9월부터 석사과정 연구원으로 활동했다. 연구과제 5건에 참여했고 국내외 장비 사양과 견적을 비교해 해외 제조사와 구매 조건을 협의했다."], ["Research operations~연구과제 관리", "Reporting and training~성과 보고와 연구 인수인계", "I compared measured results with annual targets, contributed to annual and final reports and documented instrument settings, experimental procedures and MATLAB analysis for incoming researchers.~연차별 목표와 실측 결과를 비교해 달성률을 산출하고 연차 및 최종보고서를 작성했다. 장비 설정, 실험 과정과 MATLAB 분석법을 매뉴얼로 제작해 후배 연구원에게 인계했다."], ["2020.03 – 2024.08", "B.Eng. in Biomedical Engineering~경희대학교 생체의공학과 공학사", "Kyung Hee University, Yongin, Republic of Korea~경기도 용인시"]], "training": [["2025.05", "Laboratory animal care and ethics workshop~통합 동물실험기법 워크숍", "Seoul National University College of Medicine and Seoul National University Hospital. Training in animal welfare, ethics and handling.~서울대학교 의과대학 및 서울대학교병원에서 동물복지, 실험 윤리 및 실험동물 취급 교육과 실습을 이수했다."], ["2025.04 – 2026.12", "Apply Korea", "I mentored prospective students from Pakistan in English and Urdu on university applications and life in Korea.~파키스탄 학생들에게 영어와 우르두어로 국내 대학 진학과 한국 생활을 안내했다."], ["2024 – 2026", "Seoul Tech Scholarship~서울 테크 스칼러십", "I represented the first cohort at the welcoming ceremony for the second cohort.~제2기 발대식에서 제1기 장학생 대표로 환영 연설을 맡았다."], ["2025.01 – 2025.05", "HANKUK LIFE", "I wrote English guides to housing, finance and healthcare services in Korea.~외국인 거주자를 위해 주거, 금융, 의료 서비스 이용법을 영어로 작성했다."], ["Industry~산업 교류", "KIMES and manufacturer seminars~KIMES 및 제조사 기술 세미나", "I compared imaging and therapy equipment specifications and operating principles during annual visits.~매년 전시회와 기술 세미나에서 의료영상 및 치료기기의 주요 사양과 작동 원리를 조사했다."], ["Languages~어학", "Korean, English and Urdu~한국어, 영어, 우르두어", "Korean TOPIK 6 · English OPIc AL (2026.07) · Native Urdu~한국어 TOPIK 6급 · 영어 OPIc AL (2026.07) · 우르두어 모국어"]], "skills": [["01", "Medical image analysis~의료영상 분석", "Python, OpenCV, ImageJ · Speckle reduction, Canny edge detection, contour normalization and video overlays.~Python, OpenCV, ImageJ · 스페클 잡음 억제, Canny 경계 추출, 정규화와 프레임별 결과 중첩"], ["02", "Deep learning~딥러닝", "TensorFlow, Keras · MLP coordinate regression, U-Net segmentation, multi-task design, cross-validation and error analysis.~TensorFlow, Keras · MLP 좌표 회귀, U-Net 분할, 다중 작업 학습 구조 설계, 교차검증과 오차 분석"], ["03", "Signal processing~신호처리", "MATLAB, Prodigy · Multichannel RF acquisition, FFT filtering, beamforming and acoustic source mapping.~MATLAB, Prodigy · 다채널 RF 획득, FFT 필터링, 빔포밍, PCI 및 PAM 영상 재구성"], ["04", "Acoustic modeling~음향 모델링", "k-Wave, FEM, Gilmore–Zener · Wave propagation, field simulation and bubble dynamics in viscoelastic media.~k-Wave, FEM, Gilmore–Zener · 파동 전파와 음장 해석, 점탄성 매질 내 기포 동역학 모델링"], ["05", "System integration~시스템 통합", "HIFU, LIFU · Signal generation, RF amplification, impedance matching and synchronized motor control.~HIFU, LIFU · 신호발생기, RF 증폭기, 매칭 네트워크 연동 및 모터 제어"], ["06", "Metrology~성능평가", "Needle and fiber-optic hydrophones · Pressure mapping and focal position and size measurements.~니들 및 광섬유 하이드로폰 · 음압 분포, 초점 위치와 크기 측정"], ["07", "Prototyping~실험 장치 제작", "Autodesk Fusion and 3D printing · Fixtures and positioning hardware.~Autodesk Fusion과 3D 프린팅 · 고정 장치 및 실험용 보조 부품 제작"], ["08", "Preclinical evaluation~전임상 평가", "Phantom and excised tissue testing, B-mode acquisition, gross section photography and histology review.~팬텀 및 적출 조직 실험, 생체 B-mode 영상 획득, 조직 단면 촬영 및 조직학적 결과 분석"], ["09", "Scientific writing~연구 문서 작성", "Technical reports, manuscript revisions and responses to peer reviewers.~정부과제 보고서, 영문 원고 수정과 심사위원 답변서 작성"]], "awards": [["2025.11.07", "KSTU · Outstanding Poster Award~대한치료초음파학회 우수포스터상", "Collaborative research on passive cavitation imaging for BH and PSH.~BH 및 PSH 치료 모니터링을 위한 캐비테이션 영상 재구성 공동연구"], ["2025.05.08", "KOSOMBE · Outstanding Poster Award~대한의용생체공학회 우수포스터상", "Collaborative study of ultrasound-induced cell membrane deformation.~저강도 초음파에 의한 세포막 변형 공동연구"], ["2024.11.09", "KOSOMBE · Outstanding Paper Award~대한의용생체공학회 우수논문상", "First author · Predicting the histotripsy focus with deep learning.~제1저자 · 딥러닝 기반 히스토트립시 초점 위치 예측"], ["2022.11.05", "KOSOMBE · Outstanding Paper Award~대한의용생체공학회 우수논문상", "Cavitation in a tissue phantom under low-frequency ultrasound.~저주파 초음파를 이용한 조직 모사 팬텀 내 캐비테이션 생성"], ["2024 – 2026", "Seoul Tech Scholarship~서울테크장학금", "One of nine inaugural scholars. Two years of graduate support.~제1기 장학생 9명 중 한 명으로 선발되어 석사과정 2년간 지원을 받았다."], ["2020 – 2023", "Kyung Hee University scholarships~경희대학교 장학금", "Full entrance scholarship and academic merit awards.~입학 전액장학금 및 학업우수장학금"]], "funding": [["2026.03 – 2036.02", "NRF · Robotic histotripsy platform for precision therapy~한국연구재단 · AI 로봇 암 기반 가변압력 충격파 히스토트립시 플랫폼", "I prototyped joint segmentation and focus regression for the imaging component.~영상 분할과 초점 회귀를 결합한 초기 모델을 구현했다."], ["2025.03 – 2026.12", "NRF · Pressure-modulated shockwave histotripsy~한국연구재단 · 정밀 조직 파쇄를 위한 가변압력 충격파 히스토트립시 고도화", "I developed the experimental setup and compared treatment coverage and tissue response.~초음파 시스템을 구축하고 조사 범위와 조직 반응을 비교했다."], ["2024.07 – 2031.12", "IITP · Multimodal AI for emergency care and research training~정보통신기획평가원 · 멀티모달 AI 기반 미래 응급의료체계와 인재 양성", "My research focused on multichannel RF processing and transcranial reconstruction.~다채널 RF 신호처리와 경두개 영상 재구성을 연구했다."], ["2023.07 – 2027.12", "KEIT · Focused ultrasound for drug delivery and neuromodulation~한국산업기술기획평가원 · 혈액뇌장벽 개방과 대뇌신경조절을 위한 집속초음파 치료기기", "I compared microbubble motion with acoustic recordings.~미세기포의 광학 영상과 음향 신호를 비교했다."], ["2022.04 – 2025.12", "KMDF · Integrated thyroid tumor detection and histotripsy~범부처전주기의료기기연구개발사업단 · 갑상선 종양 자동 탐지 및 히스토트립시 통합 진단 치료 시스템", "I worked on prediction of the treatment focus from pre-treatment images.~치료 전 영상을 이용한 초점 예측을 담당했다."]], "other": [["2026.04 – 2031.03", "KIAT · Workforce training in AI product applications~한국산업기술진흥원 · 첨단분야 AI 제품응용기술 전문인력양성"], ["2024.05 – 2025.04", "NRF · Fiber-optic hydrophone infrastructure~한국연구재단 · 가변압력 충격파 연구용 광섬유 하이드로폰 구축"], ["2024.03 – 2026.02", "Kyung Hee University · Early-career investigator support~경희대학교 산학협력단 · 미래선도 신진연구자 지원"], ["2022.10 – 2024.09", "KHNP · Ultrasound therapy and nuclear imaging for liver disease~한국수력원자력 · 간질환 치료초음파와 핵의학 모니터링 영상 융합"], ["2021.03 – 2024.02", "NRF · Cavitation control for focused ultrasound surgery~한국연구재단 · 캐비테이션 정밀 제어 기반 가변압력 집속초음파 수술 기술"]], "presentations": [["2026.05", "Microbubble dynamics under microvascular flow~미세혈관 유동 조건에서 혈액뇌장벽 개방을 위한 미세기포 동역학", "KOSOMBE · Jeju", "Co-author~공저자", "bbb"], ["2025.11", "Passive cavitation imaging for BH and PSH~BH 및 PSH 치료 모니터링을 위한 캐비테이션 영상 재구성", "KSTU · Daegu", "Collaborative poster~공동연구 포스터", "pci"], ["2025.06", "Boiling histotripsy in a model of liver fibrosis~간 섬유화 동물모델에서 집속초음파 치료의 항섬유화 효과", "ISTU · Banff, Canada", "Co-author · Poster~공저자 · 포스터", "system"], ["2025.05", "Cell membrane deformation under low-intensity ultrasound~저강도 초음파에 의한 세포막 변형", "KOSOMBE · Jeju", "Co-author~공저자"], ["2024.11", "Real-time prediction of histotripsy focal position~히스토트립시 치료 초점 위치 실시간 예측", "KOSOMBE · Seoul", "First author · Oral~제1저자 · 구두 발표", "focus"], ["2024.11", "Deep learning for boiling histotripsy focus prediction~보일링 히스토트립시 초점 예측 딥러닝 모델", "KSTU · Seoul", "Poster~포스터", "focus"], ["2024.09", "Predicting the boiling histotripsy focus with AI~AI 기반 보일링 히스토트립시 초점 예측", "ISTU · Taipei, Taiwan", "First author · Oral~제1저자 · 구두 발표", "focus"], ["2024.09", "Microbubble dynamics in blood–brain barrier opening~혈액뇌장벽 개방을 위한 미세기포 동역학", "ISTU · Taipei, Taiwan", "Co-author~공저자", "bbb"], ["2023.11", "Detecting a skin layer using the Canny Edge algorithm during HIFU treatment~Canny 알고리즘 기반 초음파 영상 내 피부 경계 검출", "KOSOMBE · Seoul", "First author~제1저자", "focus"], ["2023", "Cavitation energy during BH and PSH~BH 및 PSH에서의 캐비테이션 에너지", "KSTU · Seoul", "Oral~구두 발표"], ["2023", "Cavitation energy during boiling histotripsy~보일링 히스토트립시의 캐비테이션 에너지 분석", "IEEE EMBC · Sydney, Australia", "Co-author~공저자"], ["2022.11", "Low-frequency cavitation in tissue phantoms~저주파 초음파를 이용한 팬텀 내 캐비테이션 생성", "KOSOMBE · Incheon", "Collaborative study~공동연구", "low"], ["2022.10", "Cavitation in tissue phantoms at 20 kHz~20 kHz 초음파를 이용한 팬텀 내 캐비테이션 발생", "KSTU · Seoul", "Co-author~공저자", "low"]], "news": [["2026.12", "20 kHz phantom study submitted to Scientific Reports~20 kHz 팬텀 연구 논문을 Scientific Reports에 투고"], ["2026.10", "PSH cavitation energy study submitted to Ultrasonics Sonochemistry~PSH 캐비테이션 에너지 분석 논문 투고"], ["2026.08", "Completed my M.Eng. at Kyung Hee University~경희대학교 생체의공학 석사 졸업", "I also submitted my focus prediction study to Scientific Reports as co-first author.~초점 예측 논문을 Scientific Reports에 공동 제1저자로 투고했다."], ["2026.05", "Microbubble study presented at KOSOMBE in Jeju~대한의용생체공학회 제주 학술대회에서 미세기포 공동연구 발표"], ["2025.11", "KSTU poster award for cavitation imaging~대한치료초음파학회 우수포스터상 수상"], ["2025.08", "US patent application for focal position prediction~치료 위치 예측 기술 미국 특허 출원"], ["2025.06", "Liver fibrosis study presented at ISTU in Banff~캐나다 밴프 ISTU 간 섬유화 공동연구 발표"], ["2025.05", "KOSOMBE poster award~대한의용생체공학회 우수포스터상"], ["2025.03", "Korean patent application for focal position prediction~치료 위치 예측 기술 국내 특허 출원"], ["2024.11", "KOSOMBE paper award and KSTU poster~대한의용생체공학회 우수논문상 및 대한치료초음파학회 포스터 발표"], ["2024.09", "First-author oral presentation at ISTU in Taipei~타이베이 ISTU 제1저자 구두 발표", "I began graduate study with the Seoul Tech Scholarship.~서울테크장학생으로 석사과정을 시작했다."], ["2024.08", "Completed my B.Eng. at Kyung Hee University~경희대학교 생체의공학 학사 졸업"], ["2023.11", "Presented skin boundary detection at KOSOMBE~대한의용생체공학회 피부 경계 검출 연구 발표"], ["2022.11", "KOSOMBE paper award for phantom research~팬텀 연구로 대한의용생체공학회 우수논문상 수상"], ["2022.05", "Joined the Biomedical Ultrasound Engineering Laboratory~바이오메디컬초음파공학 연구실 합류"]]};
-const main=document.querySelector('main'),$=s=>document.querySelector(s);
-const get=k=>{try{return localStorage.getItem(k)}catch{}},save=(k,v)=>{try{localStorage.setItem(k,v)}catch{}};
-let ko=get('lang')==='ko',slide=0,filter='all';
-document.body.classList.toggle('dark',(get('color-theme')||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))==='dark');
-const t=(a,b)=>ko?b:a,L=s=>s.split('~')[ko?1:0]||s.split('~')[0];
-const labels={home:'Home~홈',projects:'Projects~연구 프로젝트',experience:'Experience~연구 경력',publications:'Publications~논문과 특허',presentations:'Conferences~학술대회',funding:'Funding~연구과제',awards:'Awards~수상',skills:'Skills~기술 역량',contact:'Contact~연락처',news:'News~소식'};
-const nav=ids=>'<nav>'+ids.split(' ').map(id=>'<a class="'+(id===page||id==='projects'&&current?'on':'')+'" href="#'+id+'">'+L(labels[id])+'</a>').join('')+'</nav>';
-const link=(id,str,cls='textlink')=>'<a class="'+cls+'" href="#'+id+'">'+str+'</a>';
-const categories={all:'All~전체',AI:'Medical AI~의료영상 AI',Systems:'Ultrasound systems~초음파 시스템',Signals:'Signal processing~신호처리'};
-let page,current;
-function art(n,large=false){
-const colors=['#58efcf','#74cfff','#b8a1ff','#ffb889','#52dfef','#f9d882','#83e4bd'],c=colors[n],S=Math.sin,C=Math.cos;
-let seed=14,rand=()=>((seed=seed*16807%2147483647)/2147483647);
-const repeat=(count,f)=>Array.from({length:count},(_,i)=>f(i)).join('');
-const path=(d,o=1,w=1,col=c)=>'<path d="'+d+'" stroke="'+col+'" stroke-width="'+w+'" opacity="'+o+'" fill="none"/>';
-const dot=(x,y,r,o=1,col=c)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" opacity="'+o+'" fill="'+col+'"/>';
-const wave=(f,o,w)=>path('M'+repeat(101,i=>i*6+' '+f(i*6).toFixed(2)+' '),o,w);
-const cross=(x,y)=>path('M'+(x-22)+' '+y+'h44M'+x+' '+(y-22)+'v44',.92,1.3,'white')+dot(x,y,5,1,'white');
-let fig='';
-if(n===1){
-fig=repeat(5,i=>repeat(13,j=>path('M'+(105+j*30)+' 96L'+(164+i*68)+' 290',.18,1.6))+dot(164+i*68,290,11,.8)+dot(164+i*68,290,22,.14))+path('M80 90H510',.8,10)+path('M60 267H540M60 317H540',.45);
-}else if(n===0){
-fig+=repeat(63,i=>wave(x=>275+i*2.3+18*S(x/88+1.5+i*.01)+7*S(x/42+i*.03),.29-i*.004,1));
-fig+=repeat(95,i=>{let a=(i-47)/92,x=313+228*S(a),y=316-228*C(a);return path('M'+x+' '+y+' L'+(313+(rand()-.5)*10)+' 316 L'+(313-83*S(a))+' '+(316+83*C(a)),.13,.8)});
-fig+=repeat(34,i=>{let r=215-i*6;return path('M'+(313-r*.49)+' '+(316-r*.87)+'Q313 '+(316-r*1.13)+' '+(313+r*.49)+' '+(316-r*.87),.24+i*.009,1)});
-fig+=repeat(47,i=>{let a=(i-23)/45;return path('M'+(313+232*S(a))+' '+(316-232*C(a))+'l'+(17*S(a))+' '+(-17*C(a)),.85,3.7)});
-fig+=path('M313 46V408',.35)+dot(313,316,50,1,'url(#glow'+(large?10:n)+')')+cross(313,316);
-if(large)fig+=path('M329 316h82l32 -32h98M190 98H69',.7)+'<g fill="#d8fffa" font-family="monospace" font-size="14"><text x="68" y="87">TRANSDUCER</text><text x="449" y="274">FOCUS</text></g>';
-}else if(n===2){
-fig=repeat(33,i=>wave(x=>95+i*8+S(.16*x+i*.32)*Math.exp(-(((x-310-65*C(i*.16))/67)**2))*32,.54,1.4))+cross(310,229);
-}else if(n===3){
-fig=repeat(1200,i=>{let x=rand()*600,y=170+S(x/92)*38+rand()*190;return dot(x,y,rand()*3,rand()*.5)})+wave(x=>170+S(x/92)*38,1,4)+cross(290,255)
-}else if(n===6){
-fig=repeat(45,i=>wave(x=>115+i*5+S(x/46+i*.05)*18+(22-i)*4*Math.exp(-(((x-340)/80)**2)),.4,1.5))+repeat(40,i=>dot(320+rand()*50,192+rand()*52,rand()*4,.9))
-}else{
-fig=repeat(23,i=>{let x=60+rand()*480,y=90+rand()*240,r=4+rand()*38;return dot(x,y,r,.08)+'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="'+c+'" fill="none"/>'+dot(x-r*.35,y-r*.4,r*.15,.6)})}
-return '<svg aria-hidden="true" viewBox="0 '+(large?'0 600 470':'60 600 300')+'"><defs><radialGradient id="glow'+(large?10:n)+'"><stop stop-color="#fff"/><stop offset=".2" stop-color="'+c+'" stop-opacity=".8"/><stop offset="1" stop-color="'+c+'" stop-opacity="0"/></radialGradient></defs><rect width="600" height="470" fill="#081e31"/>'+repeat(20,i=>path('M'+i*32+' 0v470M0 '+i*32+'h600',.09)) + repeat(30,i=>path('M18 '+(73+i*11)+'h'+(i%5?5:12),.55))+fig+'</svg>'
-}
-function diagram(){return art(slide,true)+'<div class="top"><span>FIG. 0' +(slide+1)+' &nbsp; / &nbsp; '+t('SCHEMATIC','개념도')+'</span><span>ULTRASOUND</span></div><div class="bottom"><span aria-live="polite">'+L(['Acoustic focus~초음파 집속','Therapy beam~치료용 초음파 빔','Channel signals~다채널 신호','Surface detection~조직 경계 검출'][slide])+'</span><div>'+[-1,1].map(i=>'<button aria-label="'+(i<0?t('Previous','이전'):t('Next','다음'))+'" onclick="slide=(slide+'+i+'+4)%4;this.closest(\'.art\').innerHTML=diagram()">'+(i<0?'←':'→')+'</button>').join('')+'</div></div>'}
-const grid=count=>'<div class="grid">'+projects.slice(0,count).map(([id,cat,date,tools,title,q],i)=>filter!=='all'&&cat!==filter?'':link(id,art(i)+'<small>0'+(i+1)+' &nbsp; '+L(categories[cat])+'</small><h3>'+L(title)+' ↗</h3><p>'+L(q)+'</p>','card')).join('')+'</div>';
-const rows=arr=>arr.map(([a,b,d='',e=''])=>'<div class="row"><small>'+L(a)+'</small><div><h3>'+L(b)+'</h3>'+(d?'<p>'+L(d)+'</p>':'')+(e?'<span class="flag">'+L(e)+'</span>':'')+'</div></div>').join('');
-const title=(a,b='')=>'<div class="title"><small>Rafay Mahmood &nbsp; / &nbsp; 2022 — 2026</small><h1>'+a+'</h1><p class="lead">'+b+'</p></div>';
-const group=a=>'<h2 class="group">'+a+'</h2>';
-function home(){return '<div class="hero"><div><div class="kicker"><img class="portrait" alt="" src="assets/morafay.png" onerror="this.hidden=true">'+t('Biomedical Engineer','생체의공학 연구자')+' &nbsp; / &nbsp; M.Eng.</div><h1>'+t('Muhammad<br>Rafay Mahmood','마하무드 라파이')+'</h1><p>'+t('I build therapeutic ultrasound systems and use medical images and acoustic signals to predict where ultrasound will focus and see how tissue responds.','치료초음파 시스템을 구축하고, 초음파 영상으로 치료 초점의 위치를 예측합니다. 조직이 어떻게 반응하는지 수신 신호와 실험 영상으로 확인합니다.')+'</p><div class="btns">'+link('projects',t('Explore projects','프로젝트 보기')+' &nbsp; ↗','button')+link('experience',t('Background','연구 경력')+' →')+'</div></div><div class="art">'+diagram()+'</div></div><div class="stats">'+[['experience','4+',t('Years in research','년 연구 경험')],['projects',7,t('Projects','연구 프로젝트')],['funding',5,t('Funded studies','참여 과제')],['awards',4,t('Research awards','학술대회 수상')]].map(([id,n,d])=>link(id,'<b>'+n+'</b>'+d,'stat')).join('')+'</div><section><div class="flex"><h2>'+t('Selected projects','대표 연구')+'</h2>'+link('projects',t('All projects','전체 보기')+' →','mini')+'</div>'+grid(3)+'</section><div class="flex"><h2>'+t('Recent updates','최근 소식')+'</h2>'+link('news',t('Archive','모든 소식')+' →','mini')+'</div>'+rows(records.news.slice(0,3))}
-function detail(){
-let [id,cat,date,tools,name,q,a,b,result]=current;
-return '<div class="title">'+link('projects','← '+L(labels.projects))+'<h1>'+L(name)+'</h1><p class="lead">'+L(q)+'</p></div><div class="detail"><aside>'+art(projects.indexOf(current))+'<small>'+t('Concept illustration','연구 개념도')+'</small><p>'+date+'</p><p>'+tools+'</p></aside><article>'+[a,b,result].map((s,i)=>'<h3>'+L(['My role~담당 업무','Method~접근 방법','Findings and scope~결과와 검증 범위'][i])+'</h3><p>'+L(s)+'</p>').join('')+'</article></div>'+(id==='focus'?group(t('Model evaluation','모델 성능 평가'))+rows(records.metrics):'')+group(t('Related work','관련 연구'))+rows(records.presentations.filter(r=>r[4]===id).concat(records.publications.filter(r=>r[4]===id)))+ '<div class="btns">'+link(projects[(projects.indexOf(current)+1)%7][0],t('Next project','다음 연구')+' →','button')+link('projects',t('All projects','연구 목록'))+'</div>'}
-const mail='mrafaym@khu.ac.kr';
-function render(reset=true){
-page=location.hash.slice(1)||'home';current=projects.find(p=>p[0]===page);
-if(!current&&!Object.hasOwn(labels,page))page='home';
-document.documentElement.lang=ko?'ko':'en';
-document.title=(current?L(current[4]):L(labels[page]))+' | Muhammad Rafay Mahmood';
-$('header').innerHTML='<div class="wrap flex"><a class="brand" href="#home"><svg viewBox="0 0 42 40" aria-hidden="true"><path d="M2 17v6m6-12v18m6-25v32m6-26v20m6-16v12m6-19v26m6-17v8" stroke="currentColor" stroke-width="3.7" stroke-linecap="round"/></svg>Rafay Mahmood</a>'+nav('home projects experience publications skills')+'<div class="controls"><button onclick="ko=!ko;save(\'lang\',ko?\'ko\':\'en\');render(false)">'+t('한국어','EN')+'</button><button aria-label="'+t('Toggle theme','화면 테마 변경')+'" onclick="save(\'color-theme\',document.body.classList.toggle(\'dark\')?\'dark\':\'light\')"><svg width="20" height="20" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a8 8 0 0 0 11 11Z" stroke="currentColor" fill="none" stroke-width="1.8"/></svg></button>'+link('contact',L(labels.contact),'button')+'</div></div>';
-$('footer').innerHTML='<div class="wrap"><div class="flex">'+nav('experience funding presentations awards news contact')+link('home','Rafay Mahmood ↑','mini')+'</div><p>© 2026 Muhammad Rafay Mahmood &nbsp; / &nbsp; '+t('Updated 30 December 2026','2026.12.30 업데이트')+'</p></div>';
-if(reset)filter='all';
-let content='';
-if(current)content=detail();
-else if(page==='home')content=home();
-else{
-content=title(L(labels[page]),({projects:t('Seven studies across therapy systems, imaging and signal processing. Select a study to see my role and how I tested the results.','치료기기부터 영상과 신호처리까지 7개 연구에서 담당한 업무와 검증 과정을 정리했습니다.'),funding:t('Five funded projects I contributed to between May 2022 and August 2026. Dates below refer to full grant periods.','2022년 5월부터 2026년 8월까지 직접 참여한 5개 과제입니다. 각 날짜는 전체 사업 기간입니다.'),publications:t('Three submitted manuscripts. Review status as of 30 December 2026.','국제학술지에 투고한 논문 3건입니다. 심사 상태는 2026년 12월 30일 기준입니다.'),experience:t('Biomedical engineering at Kyung Hee University, South Korea.','경희대학교 생체의공학 학사 및 석사 연구 경력')}[page]));
-if(page==='projects')content+='<div class="filters">'+Object.keys(categories).map(k=>'<button data-cat="'+k+'" aria-pressed="'+(k===filter)+'" class="'+(k===filter?'on':'')+'">'+L(categories[k])+'</button>').join('')+'</div>'+grid(7);
-else if(page==='contact')content+='<h3><a class="textlink" href="mailto:'+mail+'">'+mail+'</a><button class="mini copy" onclick="copyMail(this)">'+t('Copy email','이메일 복사')+'</button></h3><div class="btns"><a class="button" href="mailto:'+mail+'">'+t('Email me','메일 보내기')+' ↗</a><a href="https://www.linkedin.com/in/muhammad-rafay-mahmood/">LinkedIn ↗</a><a href="https://github.com/MoRafay">GitHub ↗</a></div>';
-else content+=rows(records[page]);
-if(page==='experience')content+=group(t('Training and community','교육 및 대외활동'))+rows(records.training)+'<div class="btns"><button class="button" onclick="window.print()">'+t('Print experience','경력 인쇄')+'</button>'+link('skills',L(labels.skills)) +link('funding',L(labels.funding))+'</div>';
-if(page==='publications')content+=group(t('Patent applications','특허 출원'))+rows(records.patents)+link('presentations',L(labels.presentations)+' →');
-if(page==='funding')content+=group(t('Other lab grants · no personal participation claimed','소속 기간 중 연구실의 기타 과제 · 개인 참여 제외'))+rows(records.other);
-if(page==='skills'||page==='news')content+=link('projects',L(labels.projects)+' →');
-if(page==='presentations')content+=link('awards',L(labels.awards)+' →');
-}
-main.innerHTML=content;
-if(reset){window.scrollTo(0,0)}
-}
-async function copyMail(b){try{await navigator.clipboard.writeText(mail);b.textContent=t('Copied','복사 완료')}catch{b.textContent=t('Select the address to copy','주소를 선택해 복사하세요')}}
-main.onclick=e=>{if(e.target.dataset.cat){filter=e.target.dataset.cat;render(false);main.querySelector('.filters .on').focus({preventScroll:true})}};
-window.onhashchange=()=>{render();main.focus({preventScroll:true})};
-render();
-</script></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Rafay Mahmood</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <script>
+        if (localStorage.getItem('color-theme') === 'dark' || 
+            (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        indigo: { 350: '#A5B4FC', 400: '#818CF8', 600: '#4F46E5' }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; transition: background-color 0.3s ease, color 0.3s ease; } 
+        
+        .bg-custom-light { background-color: #fdfcf8; }
+        .dark .bg-custom-light { background-color: #0f172a; }        
+        
+        .bento-card { 
+            background: white; 
+            border-radius: 12px; 
+            border: 1px solid #e5e7eb; 
+            padding: 1.5rem; 
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); 
+        }
+        
+        .dark .bento-card { 
+            background: #1e293b; 
+            border-color: #334155; 
+        }
+        
+        .bento-card:hover { 
+            transform: translateY(-5px); 
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); 
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-fade-in-down { animation: fadeInDown 0.4s ease-out forwards; }
+    </style>
+</head>
+
+<body class="bg-custom-light text-slate-800 dark:text-slate-200 min-h-screen flex flex-col">
+
+    <nav class="max-w-7xl mx-auto px-6 py-6 w-full flex justify-between items-center sticky top-0 bg-custom-light/90 dark:bg-[#0f172a]/90 backdrop-blur-md z-50 border-b border-slate-200/50 dark:border-slate-800/50">
+        <a href="/" class="text-xl font-bold text-slate-900 dark:text-white tracking-tighter hover:text-indigo-600 transition-colors">
+            Muhammad Rafay Mahmood
+        </a>
+    
+        <div class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">
+            <a href="/" class="hover:text-indigo-600 transition-colors">Home</a>
+            <a href="news/archive.html" class="hover:text-indigo-600 transition-colors">News</a>
+            <a href="experience.html" class="hover:text-indigo-600 transition-colors">Experience</a>
+            <a href="publications.html" class="hover:text-indigo-600 transition-colors">Publications</a>
+            <a href="presentations.html" class="hover:text-indigo-600 transition-colors">Presentations</a>
+            <a href="projects.html" class="hover:text-indigo-600 transition-colors">Projects</a>
+            <a href="funded-research.html" class="hover:text-indigo-600 transition-colors">Funding</a>
+            <a href="skills.html" class="hover:text-indigo-600 transition-colors">Skills</a>
+            <a href="awards.html" class="hover:text-indigo-600 transition-colors">Awards</a>
+            <a href="/contact/" class="hover:text-indigo-600 transition-colors">Contact</a>
+            
+            <button id="theme-btn-desktop" class="ml-2 p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors focus:outline-none">
+                <i class="fas fa-sun text-lg text-amber-500 dark:hidden"></i>
+                <i class="fas fa-moon text-lg text-slate-400 hidden dark:block"></i>
+            </button>
+        </div>
+    
+        <div class="flex md:hidden items-center gap-3">
+            <button id="theme-btn-mobile" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors focus:outline-none">
+                <i class="fas fa-sun text-lg text-amber-500 dark:hidden"></i>
+                <i class="fas fa-moon text-lg text-slate-400 hidden dark:block"></i>
+            </button>
+            <button onclick="toggleMobileMenu()" class="p-2 text-slate-600 dark:text-slate-400 focus:outline-none">
+                <i id="menu-icon" class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+    
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 p-10 flex flex-col gap-8 text-lg font-semibold shadow-2xl animate-fade-in-down">
+            <a href="/" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Home</a>
+            <a href="news/archive.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">News</a>
+            <a href="experience.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Experience</a>
+            <a href="publications.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Publications</a>
+            <a href="presentations.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Presentations</a>
+            <a href="projects.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Projects</a>
+            <a href="funded-research.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Funding</a>
+            <a href="skills.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Skills</a>
+            <a href="awards.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Awards</a>
+            <a href="/contact/" onclick="toggleMobileMenu()" class="pt-6 border-t border-slate-100 dark:border-slate-800 hover:text-indigo-600">Contact Info</a>
+        </div>
+    </nav>
+
+    <header class="max-w-6xl mx-auto px-6 py-24 w-full border-b border-slate-200 dark:border-slate-800">
+        <div class="flex flex-col md:flex-row items-center justify-start gap-20">
+            
+            <div class="flex-shrink-0 group relative w-50 h-50 md:w-80 md:h-80 rounded-full overflow-hidden shadow-2xl transition-all duration-300 hover:-translate-y-2 hover:shadow-[0_30px_60px_rgba(79,70,229,0.3)] isolate bg-white dark:bg-slate-900" style="clip-path: circle(50%);">
+                <img 
+                    src="/assets/morafay.png" 
+                    alt="Muhammad Rafay Mahmood" 
+                    class="w-full h-full object-cover object-[center_10%] transition-transform duration-700 group-hover:scale-110 will-change-transform"
+                >
+                
+                <div class="absolute inset-0 rounded-full bg-indigo-900/40 backdrop-blur-sm flex items-center justify-center gap-6 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                    <a href="https://www.linkedin.com/in/morafay-917a3228b" target="_blank" class="w-14 h-14 bg-white/20 hover:bg-white/40 text-white rounded-2xl flex items-center justify-center backdrop-blur-md transition-all hover:scale-110">
+                        <i class="fab fa-linkedin-in text-2xl"></i>
+                    </a>
+                    <a href="https://x.com/rafayinkorea?s=21" target="_blank" class="w-14 h-14 bg-white/20 hover:bg-white/40 text-white rounded-2xl flex items-center justify-center backdrop-blur-md transition-all hover:scale-110">
+                        <i class="fab fa-x-twitter text-2xl"></i>
+                    </a>
+                    <button onclick="copyEmailToClipboard()" class="relative w-14 h-14 bg-white/20 hover:bg-white/40 text-white rounded-2xl flex items-center justify-center backdrop-blur-md transition-all hover:scale-110">
+                        <i class="far fa-envelope text-2xl"></i>
+                        <span id="copy-tooltip" class="absolute -top-12 left-1/2 -translate-x-1/2 bg-slate-800 text-white text-[10px] px-3 py-1.5 rounded-lg opacity-0 transition-opacity font-bold uppercase tracking-widest">Copied!</span>
+                    </button>
+                    <a href="https://www.instagram.com/mo_.rafi__" target="_blank" class="w-14 h-14 bg-white/20 hover:bg-white/40 text-white rounded-2xl flex items-center justify-center backdrop-blur-md transition-all hover:scale-110">
+                        <i class="fab fa-instagram text-2xl"></i>
+                    </a>
+                </div>
+                
+                <div class="absolute inset-0 rounded-full border-4 border-indigo-400 pointer-events-none z-20"></div>
+            </div>
+
+            <div class="flex-1 text-center md:text-left space-y-3">
+                <h1 class="text-3xl md:text-5xl xl:whitespace-nowrap font-extrabold text-slate-900 dark:text-white tracking-tight leading-tight">
+                    Muhammad Rafay Mahmood
+                </h1>
+                <p class="text-base md:text-xl text-slate-500 dark:text-slate-400 font-light italic leading-relaxed">
+                    Biomedical Engineer in Therapeutic Ultrasound & Medical Imaging
+                </p>
+            </div>
+            
+        </div>
+    </header>
+
+    <section class="max-w-6xl mx-auto px-6 py-12 w-full border-b border-slate-200 dark:border-slate-800">
+        <p class="text-[11px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-[0.25em] mb-8 text-center md:text-left">At a Glance</p>
+        <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-y-8 gap-x-4">
+            <a href="experience.html" class="group block text-center md:text-left transition-transform hover:-translate-y-1">
+                <p class="text-3xl md:text-4xl font-extrabold text-indigo-600 dark:text-indigo-400 tracking-tight">4<span class="text-indigo-400">+</span></p>
+                <p class="text-[11px] font-bold text-slate-500 dark:text-slate-400 group-hover:text-indigo-500 dark:group-hover:text-indigo-400 uppercase tracking-wider mt-1.5 transition-colors">Years of Research</p>
+            </a>
+            <a href="publications.html" class="group block text-center md:text-left transition-transform hover:-translate-y-1">
+                <p class="text-3xl md:text-4xl font-extrabold text-indigo-600 dark:text-indigo-400 tracking-tight">2</p>
+                <p class="text-[11px] font-bold text-slate-500 dark:text-slate-400 group-hover:text-indigo-500 dark:group-hover:text-indigo-400 uppercase tracking-wider mt-1.5 transition-colors">Patent Filings</p>
+            </a>
+            <a href="publications.html" class="group block text-center md:text-left transition-transform hover:-translate-y-1">
+                <p class="text-3xl md:text-4xl font-extrabold text-indigo-600 dark:text-indigo-400 tracking-tight">3</p>
+                <p class="text-[11px] font-bold text-slate-500 dark:text-slate-400 group-hover:text-indigo-500 dark:group-hover:text-indigo-400 uppercase tracking-wider mt-1.5 transition-colors">Manuscripts Submitted</p>
+            </a>
+            <a href="awards.html" class="group block text-center md:text-left transition-transform hover:-translate-y-1">
+                <p class="text-3xl md:text-4xl font-extrabold text-indigo-600 dark:text-indigo-400 tracking-tight">4</p>
+                <p class="text-[11px] font-bold text-slate-500 dark:text-slate-400 group-hover:text-indigo-500 dark:group-hover:text-indigo-400 uppercase tracking-wider mt-1.5 transition-colors">Research Awards</p>
+            </a>
+            <a href="presentations.html" class="group block text-center md:text-left transition-transform hover:-translate-y-1">
+                <p class="text-3xl md:text-4xl font-extrabold text-indigo-600 dark:text-indigo-400 tracking-tight">13</p>
+                <p class="text-[11px] font-bold text-slate-500 dark:text-slate-400 group-hover:text-indigo-500 dark:group-hover:text-indigo-400 uppercase tracking-wider mt-1.5 transition-colors">Presentations</p>
+            </a>
+            <a href="funded-research.html" class="group block text-center md:text-left transition-transform hover:-translate-y-1">
+                <p class="text-3xl md:text-4xl font-extrabold text-indigo-600 dark:text-indigo-400 tracking-tight">5</p>
+                <p class="text-[11px] font-bold text-slate-500 dark:text-slate-400 group-hover:text-indigo-500 dark:group-hover:text-indigo-400 uppercase tracking-wider mt-1.5 transition-colors">Funded Projects</p>
+            </a>
+        </div>
+    </section>
+
+    <main class="max-w-6xl mx-auto px-6 py-20 space-y-32 w-full">
+
+        <section id="about" class="grid grid-cols-1 md:grid-cols-3 gap-20 scroll-mt-28">
+            <div class="md:col-span-2 space-y-10 text-justify">
+                <div class="space-y-6">
+                    <h2 class="text-3xl font-bold flex items-center gap-3 text-slate-900 dark:text-white mb-2">
+                        <i class="far fa-user text-indigo-600 dark:text-indigo-400"></i> 
+                        About Me
+                    </h2>
+                    <p class="leading-relaxed text-slate-600 dark:text-slate-400 text-lg">
+                        I earned my M.Eng. in Biomedical Engineering at <a href="https://www.khu.ac.kr/eng/user/main/view.do" target="_blank" class="text-indigo-600 hover:underline font-medium decoration-2">Kyung Hee University</a>, South Korea, under the supervision of Professor <a href="https://scholar.google.com/citations?user=mOUp-FUAAAAJ&hl=en" target="_blank" class="text-indigo-600 hover:underline font-medium decoration-2"> Ki Joo Pahk</a>.
+                        I spent over four years in the Biomedical Ultrasound Engineering Lab building focused ultrasound systems and measuring how tissue responds to treatment.
+                        For my thesis, I used B-mode images to predict where a boiling histotripsy pulse would focus. I also reconstructed cavitation maps from multichannel signals and worked with Seoul National University Hospital on preclinical studies.
+                    </p>
+                    
+                    <div class="pt-2">
+                        <a href="/assets/files/cv.pdf" target="_blank" class="text-lg text-slate-600 dark:text-slate-400 font-medium underline decoration-indigo-600 decoration-2 underline-offset-8 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors">
+                            Download my CV
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="pt-8 border-t border-slate-200 dark:border-slate-800">
+                    <p class="text-[11px] font-bold text-slate-400 dark:text-slate-500 uppercase tracking-[0.25em] mb-6">Research Interests</p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="px-5 py-2 bg-slate-100/80 text-slate-600 dark:bg-slate-800/80 dark:text-slate-300 border border-slate-200 dark:border-slate-700 rounded-full text-xs font-semibold hover:border-indigo-400 transition-colors cursor-default">Ultrasound Imaging</span>
+                        <span class="px-5 py-2 bg-slate-100/80 text-slate-600 dark:bg-slate-800/80 dark:text-slate-300 border border-slate-200 dark:border-slate-700 rounded-full text-xs font-semibold hover:border-indigo-400 transition-colors cursor-default">Deep Learning</span>
+                        <span class="px-5 py-2 bg-slate-100/80 text-slate-600 dark:bg-slate-800/80 dark:text-slate-300 border border-slate-200 dark:border-slate-700 rounded-full text-xs font-semibold hover:border-indigo-400 transition-colors cursor-default">Boiling Histotripsy</span>
+                        <span class="px-5 py-2 bg-slate-100/80 text-slate-600 dark:bg-slate-800/80 dark:text-slate-300 border border-slate-200 dark:border-slate-700 rounded-full text-xs font-semibold hover:border-indigo-400 transition-colors cursor-default">Cavitation Monitoring</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-10">
+                <h2 class="text-3xl font-bold flex items-center gap-3 text-slate-900 dark:text-white">
+                    <i class="fas fa-graduation-cap text-indigo-600 dark:text-indigo-400"></i> 
+                    Education
+                </h2>
+                <div class="space-y-12 relative border-l-2 border-slate-200 dark:border-slate-800 ml-4 pl-10 py-3">
+                    <div class="relative">
+                        <span class="absolute -left-[50px] top-1.5 w-5 h-5 bg-indigo-600 rounded-full border-4 border-[#fdfcf8] dark:border-[#0f172a]"></span>
+                        <p class="font-bold text-lg text-slate-900 dark:text-white">M.Eng. in Biomedical Engineering</p>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Kyung Hee University, Republic of Korea</p>
+                        <p class="text-[11px] font-bold text-indigo-500 mt-2 uppercase tracking-widest">2024 — 2026</p>
+                    </div>
+                    <div class="relative">
+                        <span class="absolute -left-[50px] top-1.5 w-5 h-5 bg-slate-300 dark:bg-slate-700 rounded-full border-4 border-[#fdfcf8] dark:border-[#0f172a]"></span>
+                        <p class="font-bold text-lg text-slate-900 dark:text-white">B.Eng. in Biomedical Engineering</p>
+                        <p class="text-sm text-slate-500 dark:text-slate-400 font-medium">Kyung Hee University, Republic of Korea</p>
+                        <p class="text-[11px] font-bold text-slate-400 mt-2 uppercase tracking-widest">2020 — 2024</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="space-y-10 scroll-mt-28">
+            <div class="flex justify-between items-end">
+                <h2 class="text-3xl font-bold text-slate-900 dark:text-white flex items-center gap-4">
+                    <i class="far fa-newspaper text-indigo-600 dark:text-indigo-400"></i> 
+                    Latest News
+                    <span class="flex h-3.5 w-3.5">
+                        <span class="animate-ping absolute h-3.5 w-3.5 rounded-full bg-green-400 opacity-75"></span>
+                        <span class="relative rounded-full h-3.5 w-3.5 bg-green-500"></span>
+                    </span>
+                </h2>
+                <a href="news/archive.html" class="text-sm font-bold text-indigo-600 hover:underline flex items-center gap-2 transition-all hover:gap-3">
+                    More News →
+                </a>
+            </div>
+            
+            <div id="news-container" class="grid grid-cols-1 md:grid-cols-3 gap-10"></div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-16 mt-auto">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-10">
+            <div class="space-y-2 text-center md:text-left">
+                <p class="text-white font-semibold">Muhammad Rafay Mahmood</p>
+                <p class="text-sm">Copyright © 2026. All rights reserved.</p>
+            </div>
+            <div class="flex gap-10 text-sm font-medium">
+                <a href="/contact/" class="hover:text-white transition-colors">Contact</a>
+                <a href="news/archive.html" class="hover:text-white transition-colors">Odyssey Archive</a>
+                <a href="/" class="hover:text-white transition-colors">Back to Top</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            
+            menu.classList.toggle('hidden');
+            
+            if (menu.classList.contains('hidden')) {
+                icon.classList.replace('fa-times', 'fa-bars');
+            } else {
+                icon.classList.replace('fa-bars', 'fa-times');
+            }
+        }
+
+        const handleThemeSwitch = () => {
+            document.documentElement.classList.toggle('dark');
+            const isDark = document.documentElement.classList.contains('dark');
+            localStorage.setItem('color-theme', isDark ? 'dark' : 'light');
+        };
+        
+        document.getElementById('theme-btn-desktop').onclick = handleThemeSwitch;
+        document.getElementById('theme-btn-mobile').onclick = handleThemeSwitch;
+
+        async function updateNews() {
+            try {
+                const response = await fetch('news/archive.html');
+                const htmlText = await response.text();
+                const parser = new DOMParser();
+                const doc = parser.parseFromString(htmlText, 'text/html');
+                const items = doc.querySelectorAll('.odyssey-item');
+                const container = document.getElementById('news-container');
+                
+                container.innerHTML = '';
+                
+                for (let i = 0; i < Math.min(items.length, 3); i++) {
+                    const rawDate = items[i].querySelector('p').innerText;
+                    const rawTitle = items[i].querySelector('h3').innerText;
+                    const rawContent = items[i].querySelector('p:last-of-type').innerText;
+                    
+                    container.innerHTML += `
+                        <div class="bento-card flex flex-col justify-between h-full">
+                            <div>
+                                <p class="text-[10px] font-bold text-indigo-500 mb-4 uppercase tracking-[0.2em] border-b border-indigo-100 dark:border-indigo-900/50 pb-2">${rawDate}</p>
+                                <h3 class="font-bold mb-4 text-slate-900 dark:text-white text-lg leading-tight">${rawTitle}</h3>
+                                <p class="text-sm text-slate-500 dark:text-slate-400 leading-relaxed text-justify line-clamp-5">${rawContent}</p>
+                            </div>
+                        </div>`;
+                }
+            } catch (err) { 
+                console.warn('Latest news container empty or offline.');
+                document.getElementById('news-container').innerHTML = "<p class='text-sm text-slate-400 italic'>Loading Research Odyssey...</p>";
+            }
+        }
+        updateNews();
+
+        function copyEmailToClipboard() {
+            const email = "mrafaym@khu.ac.kr";
+            navigator.clipboard.writeText(email).then(() => {
+                const tooltip = document.getElementById('copy-tooltip');
+                tooltip.classList.remove('opacity-0');
+                tooltip.classList.add('opacity-100');
+                setTimeout(() => {
+                    tooltip.classList.remove('opacity-100');
+                    tooltip.classList.add('opacity-0');
+                }, 1800);
+            });
+        }
+    </script>
+</body>
+</html>
