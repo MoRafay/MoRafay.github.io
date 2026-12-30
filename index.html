@@ -310,7 +310,7 @@
                 for (let i = 0; i < Math.min(items.length, 3); i++) {
                     const rawDate = items[i].querySelector('p').innerText;
                     const rawTitle = items[i].querySelector('h3').innerText;
-                    const rawContent = items[i].querySelector('p:last-of-type').innerText;
+                    const rawContent = items[i].querySelector(':scope > p').innerText;
                     
                     container.innerHTML += `
                         <div class="bento-card flex flex-col justify-between h-full">
