@@ -1,1 +1,376 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><title>Rafay Mahmood | Projects</title><meta http-equiv="refresh" content="0; url=index.html#projects"><a href="index.html#projects">Projects</a></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Muhammad Rafay Mahmood</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+
+    <script>
+        if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else { document.documentElement.classList.remove('dark'); }
+        tailwind.config = { darkMode: 'class', theme: { extend: { colors: { indigo: { 350: '#A5B4FC', 400: '#818CF8', 600: '#4F46E5' } } } } }
+    </script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Inter', sans-serif; transition: background-color 0.3s ease, color 0.3s ease; }
+        .bg-custom-light { background-color: #fdfcf8; }
+        .dark .bg-custom-light { background-color: #0f172a; }
+        .bento-card { background: white; border-radius: 12px; border: 1px solid #e5e7eb; padding: 1.5rem; transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); cursor: pointer; }
+        .dark .bento-card { background: #1e293b; border-color: #334155; }
+        .bento-card:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); border-color: #818CF8; }
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+        .animate-fade-in-down { animation: fadeInDown 0.4s ease-out forwards; }
+    </style>
+</head>
+
+<body class="bg-custom-light text-slate-800 dark:text-slate-200 min-h-screen flex flex-col relative">
+
+    <!-- 메인 네비게이션 바 -->
+    <nav class="max-w-7xl mx-auto px-6 py-6 w-full flex justify-between items-center sticky top-0 bg-custom-light/90 dark:bg-[#0f172a]/90 backdrop-blur-md z-50 border-b border-slate-200/50 dark:border-slate-800/50">
+        <a href="/" class="text-xl font-bold text-slate-900 dark:text-white tracking-tighter hover:text-indigo-600 transition-colors">
+            Muhammad Rafay Mahmood
+        </a>
+
+        <div class="hidden md:flex items-center gap-6 text-xs font-bold uppercase tracking-widest text-slate-600 dark:text-slate-400">
+            <a href="/" class="hover:text-indigo-600 transition-colors">Home</a>
+            <a href="news/archive.html" class="hover:text-indigo-600 transition-colors">News</a>
+            <a href="experience.html" class="hover:text-indigo-600 transition-colors">Experience</a>
+            <a href="publications.html" class="hover:text-indigo-600 transition-colors">Publications</a>
+            <a href="presentations.html" class="hover:text-indigo-600 transition-colors">Presentations</a>
+            <a href="projects.html" class="text-indigo-600 dark:text-indigo-400">Projects</a>
+            <a href="funded-research.html" class="hover:text-indigo-600 transition-colors">Funding</a>
+            <a href="skills.html" class="hover:text-indigo-600 transition-colors">Skills</a>
+            <a href="awards.html" class="hover:text-indigo-600 transition-colors">Awards</a>
+            <a href="/contact/" class="hover:text-indigo-600 transition-colors">Contact</a>
+
+            <button id="theme-btn-desktop" class="ml-2 p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors focus:outline-none">
+                <i class="fas fa-sun text-lg text-amber-500 dark:hidden"></i>
+                <i class="fas fa-moon text-lg text-slate-400 hidden dark:block"></i>
+            </button>
+        </div>
+
+        <div class="flex md:hidden items-center gap-3">
+            <button id="theme-btn-mobile" class="p-2 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors focus:outline-none">
+                <i class="fas fa-sun text-lg text-amber-500 dark:hidden"></i>
+                <i class="fas fa-moon text-lg text-slate-400 hidden dark:block"></i>
+            </button>
+            <button onclick="toggleMobileMenu()" class="p-2 text-slate-600 dark:text-slate-400 focus:outline-none">
+                <i id="menu-icon" class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden absolute top-full left-0 w-full bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-800 p-10 flex flex-col gap-8 text-lg font-semibold shadow-2xl animate-fade-in-down">
+            <a href="/" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Home</a>
+            <a href="news/archive.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">News</a>
+            <a href="experience.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Experience</a>
+            <a href="publications.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Publications</a>
+            <a href="presentations.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Presentations</a>
+            <a href="projects.html" onclick="toggleMobileMenu()" class="text-indigo-600 dark:text-indigo-400">Projects</a>
+            <a href="funded-research.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Funding</a>
+            <a href="skills.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Skills</a>
+            <a href="awards.html" onclick="toggleMobileMenu()" class="hover:text-indigo-600">Awards</a>
+            <a href="/contact/" onclick="toggleMobileMenu()" class="pt-6 border-t border-slate-100 dark:border-slate-800 hover:text-indigo-600">Contact Info</a>
+        </div>
+    </nav>
+
+    <main class="max-w-4xl mx-auto px-6 py-20 w-full flex-grow space-y-16">
+        <header class="mb-12 border-b border-slate-200 dark:border-slate-800 pb-10 text-center md:text-left">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">Projects</h1>
+            <p class="text-slate-500 dark:text-slate-400 italic text-lg leading-relaxed">
+                "Research innovations & developments."
+            </p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8" id="project-grid">
+
+            <div class="bento-card group flex flex-col h-full" onclick="openProjectModal('bh-prediction')">
+                <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300 w-14 h-14 flex items-center justify-center bg-indigo-50 dark:bg-slate-800 rounded-xl text-indigo-500">🧠</div>
+                <h3 class="font-bold text-lg mb-3 dark:text-white leading-tight">Near Real-time Focus Prediction for Boiling Histotripsy</h3>
+                <p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest mb-4">Deep Learning • 2024 – 2026</p>
+                <p class="text-sm text-indigo-600 dark:text-indigo-400 font-semibold mt-auto">Lead Researcher</p>
+            </div>
+
+            <div class="bento-card group flex flex-col h-full" onclick="openProjectModal('psh-optimization')">
+                <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300 w-14 h-14 flex items-center justify-center bg-indigo-50 dark:bg-slate-800 rounded-xl text-indigo-500">⚙️</div>
+                <h3 class="font-bold text-lg mb-3 dark:text-white leading-tight">Optimization of BH &amp; Pressure-Modulated Shockwave Histotripsy</h3>
+                <p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest mb-4">Hardware • Acoustics • Mar 2025 – Aug 2026</p>
+                <p class="text-sm text-indigo-600 dark:text-indigo-400 font-semibold mt-auto">Researcher</p>
+            </div>
+
+            <div class="bento-card group flex flex-col h-full" onclick="openProjectModal('bbb-opening')">
+                <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300 w-14 h-14 flex items-center justify-center bg-indigo-50 dark:bg-slate-800 rounded-xl text-indigo-500">🧫</div>
+                <h3 class="font-bold text-lg mb-3 dark:text-white leading-tight">Cavitation in Ultrasound-Mediated BBB Opening</h3>
+                <p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest mb-4">Cavitation • Dec 2023 – Aug 2026</p>
+                <p class="text-sm text-indigo-600 dark:text-indigo-400 font-semibold mt-auto">Researcher</p>
+            </div>
+
+            <div class="bento-card group flex flex-col h-full" onclick="openProjectModal('transcranial-imaging')">
+                <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300 w-14 h-14 flex items-center justify-center bg-indigo-50 dark:bg-slate-800 rounded-xl text-indigo-500">📡</div>
+                <h3 class="font-bold text-lg mb-3 dark:text-white leading-tight">Transcranial Cavitation Imaging and Beamforming</h3>
+                <p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest mb-4">Beamforming • Jul 2024 – Aug 2026</p>
+                <p class="text-sm text-indigo-600 dark:text-indigo-400 font-semibold mt-auto">Researcher</p>
+            </div>
+
+            <div class="bento-card group flex flex-col h-full" onclick="openProjectModal('low-freq-cavitation')">
+                <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300 w-14 h-14 flex items-center justify-center bg-indigo-50 dark:bg-slate-800 rounded-xl text-indigo-500">🌊</div>
+                <h3 class="font-bold text-lg mb-3 dark:text-white leading-tight">Cavitation in Viscoelastic Media at 20 kHz</h3>
+                <p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest mb-4">Acoustics • Sep 2022 – Aug 2026</p>
+                <p class="text-sm text-indigo-600 dark:text-indigo-400 font-semibold mt-auto">Researcher</p>
+            </div>
+
+            <div class="bento-card group flex flex-col h-full" onclick="openProjectModal('a-net')">
+                <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300 w-14 h-14 flex items-center justify-center bg-indigo-50 dark:bg-slate-800 rounded-xl text-indigo-500">🕸️</div>
+                <h3 class="font-bold text-lg mb-3 dark:text-white leading-tight">Acoustic Net-Assisted Sonothrombolysis</h3>
+                <p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest mb-4">HIFU • dFUS • Mar 2025 – Feb 2026</p>
+                <p class="text-sm text-indigo-600 dark:text-indigo-400 font-semibold mt-auto">Researcher</p>
+            </div>
+
+            <div class="bento-card group flex flex-col h-full" onclick="openProjectModal('unet')">
+                <div class="text-4xl mb-6 group-hover:scale-110 transition-transform duration-300 w-14 h-14 flex items-center justify-center bg-indigo-50 dark:bg-slate-800 rounded-xl text-indigo-500">🖥️</div>
+                <h3 class="font-bold text-lg mb-3 dark:text-white leading-tight">Surface-Guided U-Net for Segmentation and Focus Prediction</h3>
+                <p class="text-[10px] text-slate-500 uppercase font-bold tracking-widest mb-4">Deep Learning • Mar 2026 – Aug 2026</p>
+                <p class="text-sm text-indigo-600 dark:text-indigo-400 font-semibold mt-auto">Researcher</p>
+            </div>
+
+        </div>
+
+        <footer class="mt-24 pt-10 border-t border-slate-200 dark:border-slate-800 text-center">
+            <a href="/" class="text-indigo-600 font-bold hover:underline transition-all hover:gap-4 flex items-center justify-center gap-2">
+                <i class="fas fa-home"></i> Back to Home
+            </a>
+        </footer>
+    </main>
+
+    <a href="#" class="fixed bottom-8 right-8 z-50 flex flex-col items-center gap-1 text-slate-400 hover:text-indigo-600 transition-all duration-300 group">
+        <span class="text-2xl group-hover:-translate-y-1 transition-transform">↑</span>
+        <span class="text-[10px] font-bold tracking-widest uppercase">TOP</span>
+    </a>
+
+    <!-- Modal Background & Container -->
+    <div id="project-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 sm:p-6 opacity-0 transition-opacity duration-300">
+        <div class="absolute inset-0 bg-slate-900/60 backdrop-blur-sm" onclick="closeProjectModal()"></div>
+        <div class="relative bg-white dark:bg-slate-900 max-w-2xl w-full rounded-3xl p-8 sm:p-10 shadow-2xl overflow-y-auto max-h-[90vh] transform scale-95 transition-transform duration-300 border border-slate-200 dark:border-slate-800" id="modal-inner">
+            <button onclick="closeProjectModal()" class="absolute top-6 right-6 w-8 h-8 flex items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white transition-colors focus:outline-none">
+                <i class="fas fa-times"></i>
+            </button>
+            <div id="modal-content">
+                <!-- Content injected via JS -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            const icon = document.getElementById('menu-icon');
+            menu.classList.toggle('hidden');
+            if (menu.classList.contains('hidden')) {
+                icon.classList.replace('fa-times', 'fa-bars');
+            } else {
+                icon.classList.replace('fa-bars', 'fa-times');
+            }
+        }
+
+        const handleThemeSwitch = () => {
+            document.documentElement.classList.toggle('dark');
+            const isDark = document.documentElement.classList.contains('dark');
+            localStorage.setItem('color-theme', isDark ? 'dark' : 'light');
+        };
+
+        document.getElementById('theme-btn-desktop').onclick = handleThemeSwitch;
+        document.getElementById('theme-btn-mobile').onclick = handleThemeSwitch;
+
+        const projectData = {
+    "bh-prediction": {
+        "title": "Near Real-time Focus Prediction for Boiling Histotripsy",
+        "duration": "2024 – 2026",
+        "role": "Lead Researcher",
+        "status": "Completed",
+        "desc": "How far does a therapy focus shift when the tissue surface curves or tilts? I used a B-mode image taken before treatment to predict the lateral and axial coordinates of peak pressure.",
+        "accomplishments": [
+            "I measured the transducer field with a hydrophone and matched the location and size of the focus in k-Wave. I varied surface geometry, angle, distance and depth, then used the pressure maximum in each simulation as the training label.",
+            "I suppressed speckle, traced the water–tissue boundary with Canny edge detection and normalized the contour images. I trained and cross-validated an MLP regressor, then compared its predictions with simulations and physical measurements at 8 and 20 mm in shaped phantoms and excised bovine liver.",
+            "On independent simulations, the phantom model achieved R² 0.93 and RMSE 0.16 mm. The bovine liver model achieved R² 0.92 and RMSE 0.17 mm.",
+            "In physical phantom tests, axial MAE ranged from approximately 0.26 to 1.73 mm. Lateral MAE was generally at or below 1 mm.",
+            "The phantom tests showed why reporting a single simulation score would obscure the largest errors. Axial errors varied across surface conditions. This work led to oral presentations in Taipei and Seoul, a KOSOMBE award and patent applications in Korea and the US."
+        ],
+        "tech": [
+            "OpenCV",
+            "k-Wave",
+            "TensorFlow",
+            "Keras",
+            "MLP"
+        ]
+    },
+    "psh-optimization": {
+        "title": "Optimization of BH and Pressure-Modulated Shockwave Histotripsy",
+        "duration": "Mar 2025 – Aug 2026",
+        "role": "Researcher",
+        "status": "Completed",
+        "desc": "A focus measured in water describes one point. How can a treatment system cover a volume without repeatedly exposing the same region?",
+        "accomplishments": [
+            "I assembled the generator, RF amplifier, matching network and transducer. I designed and printed mounts, measured pressure and focal dimensions with needle and fiber-optic hydrophones, and used high-speed footage to time the onset of boiling.",
+            "I expanded sonication from points to lines, planes and volumes. To limit overlap and heat accumulation, I changed the order of exposures and coordinated stage speed with pulse timing. I compared boiling and pressure-modulated shockwave histotripsy in gels and excised tissues.",
+            "With Seoul National University Hospital, I set up the porcine study, delivered exposures and compared section photographs with planned coverage and histology. I also checked boundary extraction on porcine B-mode images. This check covered the contour detector only."
+        ],
+        "tech": [
+            "2 MHz HIFU",
+            "BH",
+            "PSH",
+            "Hydrophone",
+            "Autodesk Fusion"
+        ]
+    },
+    "bbb-opening": {
+        "title": "Cavitation in Ultrasound-Mediated BBB Opening",
+        "duration": "Dec 2023 – Aug 2026",
+        "role": "Researcher",
+        "status": "Completed",
+        "desc": "In a study of focused ultrasound for blood–brain barrier opening, what could we learn by observing the same exposure in two ways?",
+        "accomplishments": [
+            "I selected drive and measurement equipment and built a setup for low-intensity focused ultrasound exposure and optical observation under flow.",
+            "I reviewed images before and after exposure, analyzed the RF spectrum and mapped emission locations using the reconstruction methods from the transcranial study.",
+            "Comparing optical motion with the acoustic maps gave us two observations of bubble response for each exposure condition. I co-authored presentations at ISTU 2024 and KOSOMBE 2026."
+        ],
+        "tech": [
+            "LIFU",
+            "Optical imaging",
+            "FFT",
+            "PCI",
+            "PAM"
+        ]
+    },
+    "transcranial-imaging": {
+        "title": "Transcranial Cavitation Imaging and Beamforming",
+        "duration": "Jul 2024 – Aug 2026",
+        "role": "Researcher",
+        "status": "Completed",
+        "desc": "Where did a bubble emit sound? The same event reaches individual array elements at different times, and the skull changes the propagation path.",
+        "accomplishments": [
+            "I acquired multichannel RF data with the S-Sharp Prodigy and processed each channel in MATLAB. Frequency filtering isolated fundamental, harmonic and subharmonic components for comparison.",
+            "I aligned channels using arrival-time differences and reconstructed two-dimensional emission maps with passive cavitation imaging and passive acoustic mapping. I ran paired k-Wave models with and without the skull to examine delays and scattering.",
+            "I examined how the position and spread of the reconstructed source changed and reused the reconstruction workflow on recordings from microbubble experiments."
+        ],
+        "tech": [
+            "Prodigy",
+            "MATLAB",
+            "FFT",
+            "Beamforming",
+            "PCI",
+            "PAM"
+        ]
+    },
+    "low-freq-cavitation": {
+        "title": "Cavitation in Viscoelastic Media at 20 kHz",
+        "duration": "Sep 2022 – Aug 2026",
+        "role": "Researcher",
+        "status": "Completed",
+        "desc": "Can low-frequency ultrasound produce mechanical fractionation below 1 MPa in a tissue-mimicking phantom?",
+        "accomplishments": [
+            "I worked on 20 kHz phantom experiments and recorded bubble formation, growth and collapse with a high-speed camera.",
+            "I analyzed changes over time and compared high-speed observations with a two-dimensional finite element field model and Gilmore–Zener bubble dynamics calculations.",
+            "We observed cavitation and mechanical fractionation under the tested phantom conditions. I helped visualize the results and co-authored the manuscript submitted to Scientific Reports in December 2026."
+        ],
+        "tech": [
+            "20 kHz",
+            "FEM",
+            "Gilmore–Zener",
+            "High-speed imaging"
+        ]
+    },
+    "a-net": {
+        "title": "Acoustic Net-Assisted Sonothrombolysis",
+        "duration": "Mar 2025 – Feb 2026",
+        "role": "Researcher",
+        "status": "Completed",
+        "desc": "After clot fragmentation, can an acoustic field capture material carried downstream in a flow model?",
+        "accomplishments": [
+            "I adjusted the output of a dual-focused transducer and compared capture across bead sizes, flow velocities and acoustic outputs.",
+            "I tracked trajectories optically before and after fragmentation and evaluated the vessel wall for damage under each condition.",
+            "The flow experiments showed recapture of residual fragments. The observation applies to the experimental model and does not establish clinical efficacy."
+        ],
+        "tech": [
+            "1 MHz dFUS",
+            "Acoustic radiation force",
+            "Flow model"
+        ]
+    },
+    "unet": {
+        "title": "Surface-Guided U-Net for Segmentation and Focus Prediction",
+        "duration": "Mar 2026 – Aug 2026",
+        "role": "Researcher",
+        "status": "Completed",
+        "desc": "The first model needed a separate contour extraction step. Could one image encoder support both tissue segmentation and focal coordinates?",
+        "accomplishments": [
+            "I traced the input and output shapes of the contour detector and regressor, prepared B-mode training images and implemented a U-Net for tissue segmentation.",
+            "Segmentation needs a spatial mask, while regression returns a coordinate pair. I designed separate output branches that share image features and implemented the initial joint architecture.",
+            "I implemented frame-by-frame inference and overlaid the detected boundary on video for inspection. The integrated model remained a prototype. The reported focus accuracy belongs to the earlier MLP."
+        ],
+        "tech": [
+            "U-Net",
+            "TensorFlow",
+            "Multi-task learning"
+        ]
+    }
+};
+
+        const modal = document.getElementById('project-modal');
+        const modalInner = document.getElementById('modal-inner');
+
+        function openProjectModal(id) {
+            const data = projectData[id];
+            const techTags = data.tech.map(t => `<span class="px-3 py-1 bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 rounded-full text-[11px] font-bold">${t}</span>`).join('');
+            const accItems = data.accomplishments.map(a => `<li class="flex gap-3 text-sm text-slate-600 dark:text-slate-400 leading-relaxed"><i class="fas fa-circle-check text-indigo-500 mt-1 flex-shrink-0"></i><span>${a}</span></li>`).join('');
+
+            document.getElementById('modal-content').innerHTML = `
+                <p class="text-indigo-600 dark:text-indigo-400 font-bold text-[10px] uppercase tracking-widest mb-2">Project Details</p>
+                <h2 class="text-2xl sm:text-3xl font-bold mb-8 dark:text-white leading-tight pr-8">${data.title}</h2>
+
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-y-6 gap-x-4 text-sm border-y border-slate-100 dark:border-slate-800 py-6 mb-8 bg-slate-50/50 dark:bg-slate-900/50 rounded-xl px-4">
+                    <div><p class="text-slate-400 font-bold uppercase text-[10px] tracking-widest mb-1">Duration</p><p class="font-medium dark:text-slate-200">${data.duration}</p></div>
+                    <div><p class="text-slate-400 font-bold uppercase text-[10px] tracking-widest mb-1">Role</p><p class="font-medium dark:text-slate-200">${data.role}</p></div>
+                    <div><p class="text-slate-400 font-bold uppercase text-[10px] tracking-widest mb-1">Status</p><p class="${data.status === 'Ongoing' ? 'text-green-500' : 'text-indigo-500'} font-bold">${data.status}</p></div>
+                </div>
+
+                <div class="space-y-4 mb-8">
+                    <p class="text-slate-800 dark:text-slate-200 font-bold text-lg">Overview</p>
+                    <p class="text-slate-600 dark:text-slate-400 leading-relaxed text-justify text-sm">${data.desc}</p>
+                </div>
+
+                <div class="space-y-4 mb-8">
+                    <p class="text-slate-800 dark:text-slate-200 font-bold text-lg">Key Contributions</p>
+                    <ul class="space-y-3">${accItems}</ul>
+                </div>
+
+                <div class="space-y-4">
+                    <p class="text-slate-800 dark:text-slate-200 font-bold text-lg">Technologies Used</p>
+                    <div class="flex flex-wrap gap-2">
+                        ${techTags}
+                    </div>
+                </div>
+            `;
+
+            modal.classList.remove('hidden');
+            void modal.offsetWidth;
+            modal.classList.remove('opacity-0');
+            modalInner.classList.remove('scale-95');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeProjectModal() {
+            modal.classList.add('opacity-0');
+            modalInner.classList.add('scale-95');
+            setTimeout(() => {
+                modal.classList.add('hidden');
+                document.body.style.overflow = 'auto';
+            }, 300);
+        }
+    </script>
+</body>
+</html>
